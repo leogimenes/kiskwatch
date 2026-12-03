@@ -192,7 +192,6 @@
   ],
   "side": null,
   "days": [
-   1,
    4,
    6
   ],
@@ -229,7 +228,7 @@
    1140,
    1320
   ],
-  "minutes": 0
+  "minutes": 15
  },
  {
   "id": "boss-nahma",
@@ -247,7 +246,7 @@
   "starts": [
    1260
   ],
-  "minutes": 0
+  "minutes": 15
  },
  {
   "id": "boss-tamasa-argo-kaira",
@@ -262,14 +261,37 @@
   ],
   "side": null,
   "days": [
-   1,
    4,
    6
   ],
   "starts": [
    1290
   ],
-  "minutes": 0
+  "minutes": 15
+ },
+ {
+  "id": "boss-king",
+  "kind": "boss",
+  "name": "String_STR_M_AR1_WSA_ELEKING_01_V02_001_body",
+  "also": [],
+  "where": [
+   "String_STR_Map_Abyss_Reshanta_A_body"
+  ],
+  "side": null,
+  "days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "starts": [
+   630,
+   1350
+  ],
+  "minutes": 15
  },
  {
   "id": "rift",
