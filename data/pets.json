@@ -340,6 +340,77 @@
       52165
      ]
     }
+   },
+   {
+    "npcId": 2600688,
+    "npc": "String_STR_M_AR4_STI_Neuth_01_001_body",
+    "level": 45,
+    "chance": "100%",
+    "region": "Chaotic Outer Reshanta",
+    "map": "String_STR_Map_Abyss_Reshanta_D_body",
+    "mapId": 23,
+    "zones": [
+     "String_STR_Subzone_AR4_SulfurTreeIsland_body"
+    ],
+    "spawns": 30,
+    "kibelisk": {
+     "at": [
+      843,
+      -810
+     ],
+     "m": 575,
+     "name": "EnvObjData_E_AR4_TeminonLanding_TeleportArtifact_001_desc",
+     "teleport": 1,
+     "to": [
+      44,
+      56715
+     ]
+    }
+   },
+   {
+    "npcId": 2300425,
+    "npc": "String_STR_M_PD_Draupnir_Neuth_01_body",
+    "level": 45,
+    "chance": "100%",
+    "region": "Draupnir",
+    "map": "String_STR_Map_Draupnir_body",
+    "mapId": 600032,
+    "zones": [
+     "String_STR_Map_Draupnir_body",
+     "String_STR_Subzone_Draupnir_Subzone_3_body"
+    ],
+    "spawns": 16,
+    "kibelisk": null
+   },
+   {
+    "npcId": 2310425,
+    "npc": "String_STR_M_PD_Draupnir_Neuth_01_body",
+    "level": 45,
+    "chance": "100%",
+    "region": "Draupnir",
+    "map": "String_STR_Map_Draupnir_body",
+    "mapId": 600031,
+    "zones": [
+     "String_STR_Map_Draupnir_body",
+     "String_STR_Subzone_Draupnir_Subzone_3_body"
+    ],
+    "spawns": 9,
+    "kibelisk": null
+   },
+   {
+    "npcId": 2320425,
+    "npc": "String_STR_M_PD_Draupnir_Neuth_01_body",
+    "level": 68,
+    "chance": "100%",
+    "region": "Draupnir",
+    "map": "String_STR_Map_Draupnir_body",
+    "mapId": 600033,
+    "zones": [
+     "String_STR_Map_Draupnir_body",
+     "String_STR_Subzone_Draupnir_Subzone_3_body"
+    ],
+    "spawns": 16,
+    "kibelisk": null
    }
   ],
   "chests": [
@@ -696,6 +767,48 @@
       77640
      ]
     }
+   },
+   {
+    "npcId": 2300920,
+    "npc": "String_STR_M_PD_FierceHornCave_Crab_01_body",
+    "level": 63,
+    "chance": "100%",
+    "region": "Ferocious Horn Den",
+    "map": "String_STR_Map_HornCave_body",
+    "mapId": 600092,
+    "zones": [
+     "String_STR_Subzone_HornCave_1_body"
+    ],
+    "spawns": 8,
+    "kibelisk": null
+   },
+   {
+    "npcId": 2310920,
+    "npc": "String_STR_M_PD_FierceHornCave_Crab_01_body",
+    "level": 63,
+    "chance": "100%",
+    "region": "Ferocious Horn Den",
+    "map": "String_STR_Map_HornCave_body",
+    "mapId": 600091,
+    "zones": [
+     "String_STR_Subzone_HornCave_1_body"
+    ],
+    "spawns": 12,
+    "kibelisk": null
+   },
+   {
+    "npcId": 2320920,
+    "npc": "String_STR_M_PD_FierceHornCave_Crab_01_body",
+    "level": 72,
+    "chance": "100%",
+    "region": "Ferocious Horn Den",
+    "map": "String_STR_Map_HornCave_body",
+    "mapId": 600093,
+    "zones": [
+     "String_STR_Subzone_HornCave_1_body"
+    ],
+    "spawns": 8,
+    "kibelisk": null
    }
   ],
   "chests": [
@@ -1368,6 +1481,181 @@
       52165
      ]
     }
+   },
+   {
+    "npcId": 2600601,
+    "npc": "String_STR_M_AR4_DD_01_AbyssSwarm_01_001_body",
+    "level": 45,
+    "chance": "100%",
+    "region": "Chaotic Outer Reshanta",
+    "map": "String_STR_Map_Abyss_Reshanta_D_body",
+    "mapId": 23,
+    "zones": [
+     "String_STR_Subzone_AR4_DestroyedDebris_01_body"
+    ],
+    "spawns": 63,
+    "kibelisk": {
+     "at": [
+      -43350,
+      -31415
+     ],
+     "m": 540,
+     "name": "EnvObjData_E_AR4_PrimumLanding_TeleportArtifact_001_desc",
+     "teleport": 1,
+     "to": [
+      45,
+      -63550
+     ]
+    }
+   },
+   {
+    "npcId": 2600621,
+    "npc": "String_STR_M_AR4_DD_02_AbyssSwarm_01_001_body",
+    "level": 45,
+    "chance": "100%",
+    "region": "Chaotic Outer Reshanta",
+    "map": "String_STR_Map_Abyss_Reshanta_D_body",
+    "mapId": 23,
+    "zones": [
+     "String_STR_Subzone_AR4_DestroyedDebris_02_body"
+    ],
+    "spawns": 63,
+    "kibelisk": {
+     "at": [
+      44097,
+      25055
+     ],
+     "m": 542,
+     "name": "EnvObjData_E_AR4_TeminonLanding_TeleportArtifact_001_desc",
+     "teleport": 1,
+     "to": [
+      44,
+      56715
+     ]
+    }
+   },
+   {
+    "npcId": 2600641,
+    "npc": "String_STR_M_AR4_BSZ_01_AbyssSwarm_01_001_body",
+    "level": 45,
+    "chance": "100%",
+    "region": "Chaotic Outer Reshanta",
+    "map": "String_STR_Map_Abyss_Reshanta_D_body",
+    "mapId": 23,
+    "zones": [
+     "String_STR_Subzone_AR4_BlackShardZone_01_body"
+    ],
+    "spawns": 63,
+    "kibelisk": {
+     "at": [
+      -36297,
+      21519
+     ],
+     "m": 506,
+     "name": "EnvObjData_E_AR4_TeminonLanding_TeleportArtifact_001_desc",
+     "teleport": 1,
+     "to": [
+      44,
+      56715
+     ]
+    }
+   },
+   {
+    "npcId": 2600661,
+    "npc": "String_STR_M_AR4_BSZ_02_AbyssSwarm_01_001_body",
+    "level": 45,
+    "chance": "100%",
+    "region": "Chaotic Outer Reshanta",
+    "map": "String_STR_Map_Abyss_Reshanta_D_body",
+    "mapId": 23,
+    "zones": [
+     "String_STR_Subzone_AR4_BlackShardZone_02_body"
+    ],
+    "spawns": 63,
+    "kibelisk": {
+     "at": [
+      37031,
+      -28043
+     ],
+     "m": 513,
+     "name": "EnvObjData_E_AR4_PrimumLanding_TeleportArtifact_001_desc",
+     "teleport": 1,
+     "to": [
+      45,
+      -63550
+     ]
+    }
+   },
+   {
+    "npcId": 2600681,
+    "npc": "String_STR_M_AR4_STI_AbyssSwarm_01_001_body",
+    "level": 43,
+    "chance": "100%",
+    "region": "Chaotic Outer Reshanta",
+    "map": "String_STR_Map_Abyss_Reshanta_D_body",
+    "mapId": 23,
+    "zones": [
+     "String_STR_Subzone_AR4_SulfurTreeIsland_body"
+    ],
+    "spawns": 84,
+    "kibelisk": {
+     "at": [
+      -6789,
+      4349
+     ],
+     "m": 528,
+     "name": "EnvObjData_E_AR4_TeminonLanding_TeleportArtifact_001_desc",
+     "teleport": 1,
+     "to": [
+      44,
+      56715
+     ]
+    }
+   },
+   {
+    "npcId": 2300421,
+    "npc": "String_STR_M_PD_Draupnir_AbyssSwarm_01_body",
+    "level": 45,
+    "chance": "100%",
+    "region": "Draupnir",
+    "map": "String_STR_Map_Draupnir_body",
+    "mapId": 600032,
+    "zones": [
+     "String_STR_Subzone_Draupnir_Subzone_1_body",
+     "String_STR_Subzone_Draupnir_Subzone_3_body"
+    ],
+    "spawns": 15,
+    "kibelisk": null
+   },
+   {
+    "npcId": 2310421,
+    "npc": "String_STR_M_PD_Draupnir_AbyssSwarm_01_body",
+    "level": 45,
+    "chance": "100%",
+    "region": "Draupnir",
+    "map": "String_STR_Map_Draupnir_body",
+    "mapId": 600031,
+    "zones": [
+     "String_STR_Subzone_Draupnir_Subzone_1_body",
+     "String_STR_Subzone_Draupnir_Subzone_3_body"
+    ],
+    "spawns": 10,
+    "kibelisk": null
+   },
+   {
+    "npcId": 2320421,
+    "npc": "String_STR_M_PD_Draupnir_AbyssSwarm_01_body",
+    "level": 68,
+    "chance": "100%",
+    "region": "Draupnir",
+    "map": "String_STR_Map_Draupnir_body",
+    "mapId": 600033,
+    "zones": [
+     "String_STR_Subzone_Draupnir_Subzone_1_body",
+     "String_STR_Subzone_Draupnir_Subzone_3_body"
+    ],
+    "spawns": 15,
+    "kibelisk": null
    }
   ],
   "chests": [
@@ -1975,6 +2263,70 @@
       -62387
      ]
     }
+   },
+   {
+    "npcId": 2320612,
+    "npc": "String_STR_M_PD_DeusCenter_KrallPrst_01_body",
+    "level": 56,
+    "chance": "100%",
+    "region": "Deus Research Base",
+    "map": "String_STR_Map_DeusCenter_body",
+    "mapId": 600053,
+    "zones": [
+     "String_STR_Subzone_DeusCenter_7_body",
+     "String_STR_Subzone_DeusCenter_2_body",
+     "String_STR_Subzone_DeusCenter_1_body"
+    ],
+    "spawns": 17,
+    "kibelisk": null
+   },
+   {
+    "npcId": 2340612,
+    "npc": "String_STR_M_PD_DeusCenter_KrallPrst_01_body",
+    "level": 60,
+    "chance": "100%",
+    "region": "Deus Research Base",
+    "map": "String_STR_Map_DeusCenter_body",
+    "mapId": 600055,
+    "zones": [
+     "String_STR_Subzone_DeusCenter_7_body",
+     "String_STR_Subzone_DeusCenter_2_body",
+     "String_STR_Subzone_DeusCenter_1_body"
+    ],
+    "spawns": 17,
+    "kibelisk": null
+   },
+   {
+    "npcId": 2343612,
+    "npc": "String_STR_M_PD_DeusCenter_KrallPrst_01_body",
+    "level": 64,
+    "chance": "100%",
+    "region": "Deus Research Base",
+    "map": "String_STR_Map_DeusCenter_body",
+    "mapId": 600058,
+    "zones": [
+     "String_STR_Subzone_DeusCenter_7_body",
+     "String_STR_Subzone_DeusCenter_2_body",
+     "String_STR_Subzone_DeusCenter_1_body"
+    ],
+    "spawns": 17,
+    "kibelisk": null
+   },
+   {
+    "npcId": 2346612,
+    "npc": "String_STR_M_PD_DeusCenter_KrallPrst_01_body",
+    "level": 68,
+    "chance": "100%",
+    "region": "Deus Research Base",
+    "map": "String_STR_Map_DeusCenter_body",
+    "mapId": 610052,
+    "zones": [
+     "String_STR_Subzone_DeusCenter_7_body",
+     "String_STR_Subzone_DeusCenter_2_body",
+     "String_STR_Subzone_DeusCenter_1_body"
+    ],
+    "spawns": 17,
+    "kibelisk": null
    }
   ],
   "chests": [
@@ -2440,6 +2792,74 @@
       -132080
      ]
     }
+   },
+   {
+    "npcId": 2320613,
+    "npc": "String_STR_M_PD_DeusCenter_KrallReinforcedWarrior_01_body",
+    "level": 56,
+    "chance": "100%",
+    "region": "Deus Research Base",
+    "map": "String_STR_Map_DeusCenter_body",
+    "mapId": 600053,
+    "zones": [
+     "String_STR_Subzone_DeusCenter_7_body",
+     "String_STR_Subzone_DeusCenter_2_body",
+     "String_STR_Subzone_DeusCenter_6_body",
+     "String_STR_Subzone_DeusCenter_1_body"
+    ],
+    "spawns": 24,
+    "kibelisk": null
+   },
+   {
+    "npcId": 2340613,
+    "npc": "String_STR_M_PD_DeusCenter_KrallReinforcedWarrior_01_body",
+    "level": 60,
+    "chance": "100%",
+    "region": "Deus Research Base",
+    "map": "String_STR_Map_DeusCenter_body",
+    "mapId": 600055,
+    "zones": [
+     "String_STR_Subzone_DeusCenter_7_body",
+     "String_STR_Subzone_DeusCenter_2_body",
+     "String_STR_Subzone_DeusCenter_6_body",
+     "String_STR_Subzone_DeusCenter_1_body"
+    ],
+    "spawns": 24,
+    "kibelisk": null
+   },
+   {
+    "npcId": 2343613,
+    "npc": "String_STR_M_PD_DeusCenter_KrallReinforcedWarrior_01_body",
+    "level": 64,
+    "chance": "100%",
+    "region": "Deus Research Base",
+    "map": "String_STR_Map_DeusCenter_body",
+    "mapId": 600058,
+    "zones": [
+     "String_STR_Subzone_DeusCenter_7_body",
+     "String_STR_Subzone_DeusCenter_2_body",
+     "String_STR_Subzone_DeusCenter_6_body",
+     "String_STR_Subzone_DeusCenter_1_body"
+    ],
+    "spawns": 24,
+    "kibelisk": null
+   },
+   {
+    "npcId": 2346613,
+    "npc": "String_STR_M_PD_DeusCenter_KrallReinforcedWarrior_01_body",
+    "level": 68,
+    "chance": "100%",
+    "region": "Deus Research Base",
+    "map": "String_STR_Map_DeusCenter_body",
+    "mapId": 610052,
+    "zones": [
+     "String_STR_Subzone_DeusCenter_7_body",
+     "String_STR_Subzone_DeusCenter_2_body",
+     "String_STR_Subzone_DeusCenter_6_body",
+     "String_STR_Subzone_DeusCenter_1_body"
+    ],
+    "spawns": 24,
+    "kibelisk": null
    }
   ],
   "chests": [
@@ -2559,7 +2979,50 @@
   },
   "genus": "varian",
   "unreleased": false,
-  "drops": [],
+  "drops": [
+   {
+    "npcId": 2300107,
+    "npc": "String_STR_M_L1_I2_KraoElite_01_body",
+    "level": 45,
+    "chance": "100%",
+    "region": "Krao Cave",
+    "map": "String_STR_Map_Krao_Cave_body",
+    "mapId": 600001,
+    "zones": [
+     "String_STR_Map_Krao_Cave_body"
+    ],
+    "spawns": 11,
+    "kibelisk": null
+   },
+   {
+    "npcId": 2310107,
+    "npc": "String_STR_M_L1_I2_KraoElite_01_body",
+    "level": 22,
+    "chance": "100%",
+    "region": "Krao Cave",
+    "map": "String_STR_Map_Krao_Cave_body",
+    "mapId": 600002,
+    "zones": [
+     "String_STR_Map_Krao_Cave_body"
+    ],
+    "spawns": 2,
+    "kibelisk": null
+   },
+   {
+    "npcId": 2320107,
+    "npc": "String_STR_M_L1_I2_KraoElite_01_body",
+    "level": 68,
+    "chance": "100%",
+    "region": "Krao Cave",
+    "map": "String_STR_Map_Krao_Cave_body",
+    "mapId": 600004,
+    "zones": [
+     "String_STR_Map_Krao_Cave_body"
+    ],
+    "spawns": 11,
+    "kibelisk": null
+   }
+  ],
   "chests": [
    {
     "name": "String_STR_ITEM_BOX_VEHICLESOUL_A_09_B_body",
@@ -2658,6 +3121,110 @@
       -54866
      ]
     }
+   },
+   {
+    "npcId": 2600602,
+    "npc": "String_STR_M_AR4_DD_01_Neuth_02_001_body",
+    "level": 46,
+    "chance": "100%",
+    "region": "Chaotic Outer Reshanta",
+    "map": "String_STR_Map_Abyss_Reshanta_D_body",
+    "mapId": 23,
+    "zones": [
+     "String_STR_Subzone_AR4_DestroyedDebris_01_body"
+    ],
+    "spawns": 28,
+    "kibelisk": {
+     "at": [
+      -39648,
+      -32986
+     ],
+     "m": 501,
+     "name": "EnvObjData_E_AR4_PrimumLanding_TeleportArtifact_001_desc",
+     "teleport": 1,
+     "to": [
+      45,
+      -63550
+     ]
+    }
+   },
+   {
+    "npcId": 2600622,
+    "npc": "String_STR_M_AR4_DD_02_Neuth_02_001_body",
+    "level": 46,
+    "chance": "100%",
+    "region": "Chaotic Outer Reshanta",
+    "map": "String_STR_Map_Abyss_Reshanta_D_body",
+    "mapId": 23,
+    "zones": [
+     "String_STR_Subzone_AR4_DestroyedDebris_02_body"
+    ],
+    "spawns": 28,
+    "kibelisk": {
+     "at": [
+      40431,
+      26934
+     ],
+     "m": 502,
+     "name": "EnvObjData_E_AR4_TeminonLanding_TeleportArtifact_001_desc",
+     "teleport": 1,
+     "to": [
+      44,
+      56715
+     ]
+    }
+   },
+   {
+    "npcId": 2600642,
+    "npc": "String_STR_M_AR4_BSZ_01_Neuth_02_001_body",
+    "level": 46,
+    "chance": "100%",
+    "region": "Chaotic Outer Reshanta",
+    "map": "String_STR_Map_Abyss_Reshanta_D_body",
+    "mapId": 23,
+    "zones": [
+     "String_STR_Subzone_AR4_BlackShardZone_01_body"
+    ],
+    "spawns": 28,
+    "kibelisk": {
+     "at": [
+      -37912,
+      26735
+     ],
+     "m": 484,
+     "name": "EnvObjData_E_AR4_TeminonLanding_TeleportArtifact_001_desc",
+     "teleport": 1,
+     "to": [
+      44,
+      56715
+     ]
+    }
+   },
+   {
+    "npcId": 2600662,
+    "npc": "String_STR_M_AR4_BSZ_02_Neuth_02_001_body",
+    "level": 46,
+    "chance": "100%",
+    "region": "Chaotic Outer Reshanta",
+    "map": "String_STR_Map_Abyss_Reshanta_D_body",
+    "mapId": 23,
+    "zones": [
+     "String_STR_Subzone_AR4_BlackShardZone_02_body"
+    ],
+    "spawns": 28,
+    "kibelisk": {
+     "at": [
+      38646,
+      -33258
+     ],
+     "m": 491,
+     "name": "EnvObjData_E_AR4_PrimumLanding_TeleportArtifact_001_desc",
+     "teleport": 1,
+     "to": [
+      45,
+      -63550
+     ]
+    }
    }
   ],
   "chests": [
@@ -2730,6 +3297,77 @@
       52165
      ]
     }
+   },
+   {
+    "npcId": 2600692,
+    "npc": "String_STR_M_AR4_STI_NagaElite_04_001_body",
+    "level": 47,
+    "chance": "100%",
+    "region": "Chaotic Outer Reshanta",
+    "map": "String_STR_Map_Abyss_Reshanta_D_body",
+    "mapId": 23,
+    "zones": [
+     "String_STR_Subzone_AR4_SulfurTreeIsland_body"
+    ],
+    "spawns": 12,
+    "kibelisk": {
+     "at": [
+      -12690,
+      4543
+     ],
+     "m": 537,
+     "name": "EnvObjData_E_AR4_TeminonLanding_TeleportArtifact_001_desc",
+     "teleport": 1,
+     "to": [
+      44,
+      56715
+     ]
+    }
+   },
+   {
+    "npcId": 2300405,
+    "npc": "String_STR_M_PD_Draupnir_NagaElite_04_01_body",
+    "level": 45,
+    "chance": "100%",
+    "region": "Draupnir",
+    "map": "String_STR_Map_Draupnir_body",
+    "mapId": 600032,
+    "zones": [
+     "String_STR_Subzone_Draupnir_Subzone_1_body",
+     "String_STR_Subzone_Draupnir_Subzone_3_body"
+    ],
+    "spawns": 8,
+    "kibelisk": null
+   },
+   {
+    "npcId": 2310405,
+    "npc": "String_STR_M_PD_Draupnir_NagaElite_04_01_body",
+    "level": 45,
+    "chance": "100%",
+    "region": "Draupnir",
+    "map": "String_STR_Map_Draupnir_body",
+    "mapId": 600031,
+    "zones": [
+     "String_STR_Subzone_Draupnir_Subzone_1_body",
+     "String_STR_Subzone_Draupnir_Subzone_3_body"
+    ],
+    "spawns": 4,
+    "kibelisk": null
+   },
+   {
+    "npcId": 2320405,
+    "npc": "String_STR_M_PD_Draupnir_NagaElite_04_01_body",
+    "level": 68,
+    "chance": "100%",
+    "region": "Draupnir",
+    "map": "String_STR_Map_Draupnir_body",
+    "mapId": 600033,
+    "zones": [
+     "String_STR_Subzone_Draupnir_Subzone_1_body",
+     "String_STR_Subzone_Draupnir_Subzone_3_body"
+    ],
+    "spawns": 8,
+    "kibelisk": null
    }
   ],
   "chests": [
@@ -2776,6 +3414,48 @@
       58714
      ]
     }
+   },
+   {
+    "npcId": 2300212,
+    "npc": "String_STR_M_PD_UC_Conuti_01_body",
+    "level": 54,
+    "chance": "100%",
+    "region": "Urugugu Canyon",
+    "map": "String_STR_Map_Urugugu_Canyon_body",
+    "mapId": 600012,
+    "zones": [
+     "String_STR_Subzone_Urugugu_Canyon_2_body"
+    ],
+    "spawns": 19,
+    "kibelisk": null
+   },
+   {
+    "npcId": 2310212,
+    "npc": "String_STR_M_PD_UC_Conuti_01_body",
+    "level": 30,
+    "chance": "100%",
+    "region": "Urugugu Canyon",
+    "map": "String_STR_Map_Urugugu_Canyon_body",
+    "mapId": 600011,
+    "zones": [
+     "String_STR_Subzone_Urugugu_Canyon_2_body"
+    ],
+    "spawns": 6,
+    "kibelisk": null
+   },
+   {
+    "npcId": 2320212,
+    "npc": "String_STR_M_PD_UC_Conuti_01_body",
+    "level": 70,
+    "chance": "100%",
+    "region": "Urugugu Canyon",
+    "map": "String_STR_Map_Urugugu_Canyon_body",
+    "mapId": 600013,
+    "zones": [
+     "String_STR_Subzone_Urugugu_Canyon_2_body"
+    ],
+    "spawns": 19,
+    "kibelisk": null
    }
   ],
   "chests": [
@@ -3609,6 +4289,51 @@
       86321
      ]
     }
+   },
+   {
+    "npcId": 2300202,
+    "npc": "String_STR_M_PD_UC_OwlSoldier_02_body",
+    "level": 54,
+    "chance": "100%",
+    "region": "Urugugu Canyon",
+    "map": "String_STR_Map_Urugugu_Canyon_body",
+    "mapId": 600012,
+    "zones": [
+     "String_STR_Subzone_Urugugu_Canyon_1_body",
+     "String_STR_Subzone_Urugugu_Canyon_3_body"
+    ],
+    "spawns": 40,
+    "kibelisk": null
+   },
+   {
+    "npcId": 2310202,
+    "npc": "String_STR_M_PD_UC_OwlSoldier_02_body",
+    "level": 30,
+    "chance": "100%",
+    "region": "Urugugu Canyon",
+    "map": "String_STR_Map_Urugugu_Canyon_body",
+    "mapId": 600011,
+    "zones": [
+     "String_STR_Subzone_Urugugu_Canyon_1_body",
+     "String_STR_Subzone_Urugugu_Canyon_2_body"
+    ],
+    "spawns": 10,
+    "kibelisk": null
+   },
+   {
+    "npcId": 2320202,
+    "npc": "String_STR_M_PD_UC_OwlSoldier_02_body",
+    "level": 70,
+    "chance": "100%",
+    "region": "Urugugu Canyon",
+    "map": "String_STR_Map_Urugugu_Canyon_body",
+    "mapId": 600013,
+    "zones": [
+     "String_STR_Subzone_Urugugu_Canyon_1_body",
+     "String_STR_Subzone_Urugugu_Canyon_3_body"
+    ],
+    "spawns": 40,
+    "kibelisk": null
    }
   ],
   "chests": [
@@ -5306,6 +6031,48 @@
       19981
      ]
     }
+   },
+   {
+    "npcId": 2300815,
+    "npc": "String_STR_M_PD_BakronIsland_Bee_01_001_body",
+    "level": 54,
+    "chance": "100%",
+    "region": "Vakron Sky Island",
+    "map": "String_STR_Map_BakronIsland_body",
+    "mapId": 600072,
+    "zones": [
+     "String_STR_Subzone_BakronIsland_1_body"
+    ],
+    "spawns": 8,
+    "kibelisk": null
+   },
+   {
+    "npcId": 2310815,
+    "npc": "String_STR_M_PD_BakronIsland_Bee_01_001_body",
+    "level": 54,
+    "chance": "100%",
+    "region": "Vakron Sky Island",
+    "map": "String_STR_Map_BakronIsland_body",
+    "mapId": 600071,
+    "zones": [
+     "String_STR_Subzone_BakronIsland_1_body"
+    ],
+    "spawns": 7,
+    "kibelisk": null
+   },
+   {
+    "npcId": 2320815,
+    "npc": "String_STR_M_PD_BakronIsland_Bee_01_001_body",
+    "level": 70,
+    "chance": "100%",
+    "region": "Vakron Sky Island",
+    "map": "String_STR_Map_BakronIsland_body",
+    "mapId": 600073,
+    "zones": [
+     "String_STR_Subzone_BakronIsland_1_body"
+    ],
+    "spawns": 8,
+    "kibelisk": null
    }
   ],
   "chests": [
@@ -5627,6 +6394,32 @@
      "to": [
       -52708,
       52165
+     ]
+    }
+   },
+   {
+    "npcId": 2600683,
+    "npc": "String_STR_M_AR4_STI_Slime_02_001_body",
+    "level": 43,
+    "chance": "100%",
+    "region": "Chaotic Outer Reshanta",
+    "map": "String_STR_Map_Abyss_Reshanta_D_body",
+    "mapId": 23,
+    "zones": [
+     "String_STR_Subzone_AR4_SulfurTreeIsland_body"
+    ],
+    "spawns": 44,
+    "kibelisk": {
+     "at": [
+      -6659,
+      3287
+     ],
+     "m": 538,
+     "name": "EnvObjData_E_AR4_TeminonLanding_TeleportArtifact_001_desc",
+     "teleport": 1,
+     "to": [
+      44,
+      56715
      ]
     }
    }
@@ -6283,7 +7076,50 @@
   },
   "genus": "varian",
   "unreleased": false,
-  "drops": [],
+  "drops": [
+   {
+    "npcId": 2300102,
+    "npc": "String_STR_M_L1_I2_KraoWar_01_body",
+    "level": 45,
+    "chance": "100%",
+    "region": "Krao Cave",
+    "map": "String_STR_Map_Krao_Cave_body",
+    "mapId": 600001,
+    "zones": [
+     "String_STR_Map_Krao_Cave_body"
+    ],
+    "spawns": 31,
+    "kibelisk": null
+   },
+   {
+    "npcId": 2310102,
+    "npc": "String_STR_M_L1_I2_KraoWar_01_body",
+    "level": 22,
+    "chance": "100%",
+    "region": "Krao Cave",
+    "map": "String_STR_Map_Krao_Cave_body",
+    "mapId": 600002,
+    "zones": [
+     "String_STR_Map_Krao_Cave_body"
+    ],
+    "spawns": 13,
+    "kibelisk": null
+   },
+   {
+    "npcId": 2320102,
+    "npc": "String_STR_M_L1_I2_KraoWar_01_body",
+    "level": 68,
+    "chance": "100%",
+    "region": "Krao Cave",
+    "map": "String_STR_Map_Krao_Cave_body",
+    "mapId": 600004,
+    "zones": [
+     "String_STR_Map_Krao_Cave_body"
+    ],
+    "spawns": 31,
+    "kibelisk": null
+   }
+  ],
   "chests": [
    {
     "name": "String_STR_ITEM_BOX_VEHICLESOUL_A_09_B_body",
@@ -6929,7 +7765,36 @@
   },
   "genus": "cogni",
   "unreleased": false,
-  "drops": [],
+  "drops": [
+   {
+    "npcId": 2300213,
+    "npc": "String_STR_M_PD_UC_OwlSoldier_06_body",
+    "level": 54,
+    "chance": "100%",
+    "region": "Urugugu Canyon",
+    "map": "String_STR_Map_Urugugu_Canyon_body",
+    "mapId": 600012,
+    "zones": [
+     "String_STR_Subzone_Urugugu_Canyon_3_body"
+    ],
+    "spawns": 1,
+    "kibelisk": null
+   },
+   {
+    "npcId": 2320213,
+    "npc": "String_STR_M_PD_UC_OwlSoldier_06_body",
+    "level": 70,
+    "chance": "100%",
+    "region": "Urugugu Canyon",
+    "map": "String_STR_Map_Urugugu_Canyon_body",
+    "mapId": 600013,
+    "zones": [
+     "String_STR_Subzone_Urugugu_Canyon_3_body"
+    ],
+    "spawns": 1,
+    "kibelisk": null
+   }
+  ],
   "chests": [
    {
     "name": "String_STR_ITEM_BOX_VEHICLESOUL_A_06_B_body",
@@ -7005,7 +7870,52 @@
   },
   "genus": "natura",
   "unreleased": false,
-  "drops": [],
+  "drops": [
+   {
+    "npcId": 2300308,
+    "npc": "String_STR_M_PD_Fire_Temple_FireEle_04_body",
+    "level": 63,
+    "chance": "100%",
+    "region": "Fire Temple",
+    "map": "String_STR_Map_Fire_Temple_body",
+    "mapId": 600022,
+    "zones": [
+     "String_STR_Subzone_Fire_Temple_Temple_body",
+     "String_STR_Subzone_Fire_Temple_Cave1_body"
+    ],
+    "spawns": 6,
+    "kibelisk": null
+   },
+   {
+    "npcId": 2310308,
+    "npc": "String_STR_M_PD_Fire_Temple_FireEle_04_body",
+    "level": 37,
+    "chance": "100%",
+    "region": "Fire Temple",
+    "map": "String_STR_Map_Fire_Temple_body",
+    "mapId": 600021,
+    "zones": [
+     "String_STR_Subzone_Fire_Temple_Temple_body"
+    ],
+    "spawns": 3,
+    "kibelisk": null
+   },
+   {
+    "npcId": 2320308,
+    "npc": "String_STR_M_PD_Fire_Temple_FireEle_04_body",
+    "level": 72,
+    "chance": "100%",
+    "region": "Fire Temple",
+    "map": "String_STR_Map_Fire_Temple_body",
+    "mapId": 600023,
+    "zones": [
+     "String_STR_Subzone_Fire_Temple_Temple_body",
+     "String_STR_Subzone_Fire_Temple_Cave1_body"
+    ],
+    "spawns": 6,
+    "kibelisk": null
+   }
+  ],
   "chests": [
    {
     "name": "String_STR_ITEM_BOX_VEHICLESOUL_A_08_B_body",
@@ -7293,6 +8203,48 @@
       73651
      ]
     }
+   },
+   {
+    "npcId": 2300216,
+    "npc": "String_STR_M_PD_UC_Pino_01_body",
+    "level": 54,
+    "chance": "100%",
+    "region": "Urugugu Canyon",
+    "map": "String_STR_Map_Urugugu_Canyon_body",
+    "mapId": 600012,
+    "zones": [
+     "String_STR_Subzone_Urugugu_Canyon_3_body"
+    ],
+    "spawns": 7,
+    "kibelisk": null
+   },
+   {
+    "npcId": 2310216,
+    "npc": "String_STR_M_PD_UC_Pino_01_body",
+    "level": 30,
+    "chance": "100%",
+    "region": "Urugugu Canyon",
+    "map": "String_STR_Map_Urugugu_Canyon_body",
+    "mapId": 600011,
+    "zones": [
+     "String_STR_Subzone_Urugugu_Canyon_3_body"
+    ],
+    "spawns": 2,
+    "kibelisk": null
+   },
+   {
+    "npcId": 2320216,
+    "npc": "String_STR_M_PD_UC_Pino_01_body",
+    "level": 70,
+    "chance": "100%",
+    "region": "Urugugu Canyon",
+    "map": "String_STR_Map_Urugugu_Canyon_body",
+    "mapId": 600013,
+    "zones": [
+     "String_STR_Subzone_Urugugu_Canyon_3_body"
+    ],
+    "spawns": 7,
+    "kibelisk": null
    }
   ],
   "chests": [
@@ -7339,6 +8291,34 @@
       88304
      ]
     }
+   },
+   {
+    "npcId": 2300217,
+    "npc": "String_STR_M_PD_UC_Pino_02_body",
+    "level": 54,
+    "chance": "100%",
+    "region": "Urugugu Canyon",
+    "map": "String_STR_Map_Urugugu_Canyon_body",
+    "mapId": 600012,
+    "zones": [
+     "String_STR_Subzone_Urugugu_Canyon_3_body"
+    ],
+    "spawns": 7,
+    "kibelisk": null
+   },
+   {
+    "npcId": 2320217,
+    "npc": "String_STR_M_PD_UC_Pino_02_body",
+    "level": 70,
+    "chance": "100%",
+    "region": "Urugugu Canyon",
+    "map": "String_STR_Map_Urugugu_Canyon_body",
+    "mapId": 600013,
+    "zones": [
+     "String_STR_Subzone_Urugugu_Canyon_3_body"
+    ],
+    "spawns": 7,
+    "kibelisk": null
    }
   ],
   "chests": [
@@ -7412,6 +8392,32 @@
       52165
      ]
     }
+   },
+   {
+    "npcId": 2600684,
+    "npc": "String_STR_M_AR4_STI_Fish_01_V01_001_body",
+    "level": 44,
+    "chance": "100%",
+    "region": "Chaotic Outer Reshanta",
+    "map": "String_STR_Map_Abyss_Reshanta_D_body",
+    "mapId": 23,
+    "zones": [
+     "String_STR_Subzone_AR4_SulfurTreeIsland_body"
+    ],
+    "spawns": 18,
+    "kibelisk": {
+     "at": [
+      -404,
+      -11489
+     ],
+     "m": 521,
+     "name": "EnvObjData_E_AR4_PrimumLanding_TeleportArtifact_001_desc",
+     "teleport": 1,
+     "to": [
+      45,
+      -63550
+     ]
+    }
    }
   ],
   "chests": [
@@ -7432,7 +8438,64 @@
   },
   "genus": "natura",
   "unreleased": false,
-  "drops": [],
+  "drops": [
+   {
+    "npcId": 2330704,
+    "npc": "String_STR_M_PD_Arkanis_WaterEle_04_body",
+    "level": 56,
+    "chance": "100%",
+    "region": "Shattered Arkanis",
+    "map": "String_STR_Map_Arkanis_body",
+    "mapId": 600063,
+    "zones": [
+     "String_STR_Map_Arkanis_2_body"
+    ],
+    "spawns": 9,
+    "kibelisk": null
+   },
+   {
+    "npcId": 2350704,
+    "npc": "String_STR_M_PD_Arkanis_WaterEle_04_body",
+    "level": 60,
+    "chance": "100%",
+    "region": "Shattered Arkanis",
+    "map": "String_STR_Map_Arkanis_body",
+    "mapId": 600065,
+    "zones": [
+     "String_STR_Map_Arkanis_2_body"
+    ],
+    "spawns": 9,
+    "kibelisk": null
+   },
+   {
+    "npcId": 2353704,
+    "npc": "String_STR_M_PD_Arkanis_WaterEle_04_body",
+    "level": 64,
+    "chance": "100%",
+    "region": "Shattered Arkanis",
+    "map": "String_STR_Map_Arkanis_body",
+    "mapId": 600068,
+    "zones": [
+     "String_STR_Map_Arkanis_2_body"
+    ],
+    "spawns": 9,
+    "kibelisk": null
+   },
+   {
+    "npcId": 2356704,
+    "npc": "String_STR_M_PD_Arkanis_WaterEle_04_body",
+    "level": 68,
+    "chance": "100%",
+    "region": "Shattered Arkanis",
+    "map": "String_STR_Map_Arkanis_body",
+    "mapId": 610062,
+    "zones": [
+     "String_STR_Map_Arkanis_2_body"
+    ],
+    "spawns": 9,
+    "kibelisk": null
+   }
+  ],
   "chests": [
    {
     "name": "String_STR_ITEM_BOX_VEHICLESOUL_A_08_B_body",
@@ -7973,6 +9036,51 @@
       77640
      ]
     }
+   },
+   {
+    "npcId": 2300307,
+    "npc": "String_STR_M_PD_Fire_Temple_FireEle_03_body",
+    "level": 63,
+    "chance": "100%",
+    "region": "Fire Temple",
+    "map": "String_STR_Map_Fire_Temple_body",
+    "mapId": 600022,
+    "zones": [
+     "String_STR_Subzone_Fire_Temple_Cave2_body",
+     "String_STR_Subzone_Fire_Temple_Temple_body"
+    ],
+    "spawns": 32,
+    "kibelisk": null
+   },
+   {
+    "npcId": 2310307,
+    "npc": "String_STR_M_PD_Fire_Temple_FireEle_03_body",
+    "level": 37,
+    "chance": "100%",
+    "region": "Fire Temple",
+    "map": "String_STR_Map_Fire_Temple_body",
+    "mapId": 600021,
+    "zones": [
+     "String_STR_Subzone_Fire_Temple_Temple_body",
+     "String_STR_Subzone_Fire_Temple_Cave2_body"
+    ],
+    "spawns": 7,
+    "kibelisk": null
+   },
+   {
+    "npcId": 2320307,
+    "npc": "String_STR_M_PD_Fire_Temple_FireEle_03_body",
+    "level": 72,
+    "chance": "100%",
+    "region": "Fire Temple",
+    "map": "String_STR_Map_Fire_Temple_body",
+    "mapId": 600023,
+    "zones": [
+     "String_STR_Subzone_Fire_Temple_Cave2_body",
+     "String_STR_Subzone_Fire_Temple_Temple_body"
+    ],
+    "spawns": 32,
+    "kibelisk": null
    }
   ],
   "chests": [
@@ -8356,6 +9464,318 @@
       -54866
      ]
     }
+   },
+   {
+    "npcId": 2600605,
+    "npc": "String_STR_M_AR4_DD_01_Kalnif_02_001_body",
+    "level": 46,
+    "chance": "100%",
+    "region": "Chaotic Outer Reshanta",
+    "map": "String_STR_Map_Abyss_Reshanta_D_body",
+    "mapId": 23,
+    "zones": [
+     "String_STR_Subzone_AR4_DestroyedDebris_01_body"
+    ],
+    "spawns": 22,
+    "kibelisk": {
+     "at": [
+      -43389,
+      -33518
+     ],
+     "m": 528,
+     "name": "EnvObjData_E_AR4_PrimumLanding_TeleportArtifact_001_desc",
+     "teleport": 1,
+     "to": [
+      45,
+      -63550
+     ]
+    }
+   },
+   {
+    "npcId": 2600606,
+    "npc": "String_STR_M_AR4_DD_01_Kalnif_02_002_body",
+    "level": 46,
+    "chance": "100%",
+    "region": "Chaotic Outer Reshanta",
+    "map": "String_STR_Map_Abyss_Reshanta_D_body",
+    "mapId": 23,
+    "zones": [
+     "String_STR_Subzone_AR4_DestroyedDebris_01_body"
+    ],
+    "spawns": 12,
+    "kibelisk": {
+     "at": [
+      -41164,
+      -46788
+     ],
+     "m": 445,
+     "name": "EnvObjData_E_AR4_PrimumLanding_TeleportArtifact_001_desc",
+     "teleport": 1,
+     "to": [
+      45,
+      -63550
+     ]
+    }
+   },
+   {
+    "npcId": 2600607,
+    "npc": "String_STR_M_AR4_DD_01_Kalnif_02_003_body",
+    "level": 46,
+    "chance": "100%",
+    "region": "Chaotic Outer Reshanta",
+    "map": "String_STR_Map_Abyss_Reshanta_D_body",
+    "mapId": 23,
+    "zones": [
+     "String_STR_Subzone_AR4_DestroyedDebris_01_body"
+    ],
+    "spawns": 8,
+    "kibelisk": {
+     "at": [
+      -24392,
+      -33982
+     ],
+     "m": 384,
+     "name": "EnvObjData_E_AR4_PrimumLanding_TeleportArtifact_001_desc",
+     "teleport": 1,
+     "to": [
+      45,
+      -63550
+     ]
+    }
+   },
+   {
+    "npcId": 2600625,
+    "npc": "String_STR_M_AR4_DD_02_Kalnif_02_001_body",
+    "level": 46,
+    "chance": "100%",
+    "region": "Chaotic Outer Reshanta",
+    "map": "String_STR_Map_Abyss_Reshanta_D_body",
+    "mapId": 23,
+    "zones": [
+     "String_STR_Subzone_AR4_DestroyedDebris_02_body"
+    ],
+    "spawns": 22,
+    "kibelisk": {
+     "at": [
+      44172,
+      27466
+     ],
+     "m": 529,
+     "name": "EnvObjData_E_AR4_TeminonLanding_TeleportArtifact_001_desc",
+     "teleport": 1,
+     "to": [
+      44,
+      56715
+     ]
+    }
+   },
+   {
+    "npcId": 2600626,
+    "npc": "String_STR_M_AR4_DD_02_Kalnif_02_002_body",
+    "level": 46,
+    "chance": "100%",
+    "region": "Chaotic Outer Reshanta",
+    "map": "String_STR_Map_Abyss_Reshanta_D_body",
+    "mapId": 23,
+    "zones": [
+     "String_STR_Subzone_AR4_DestroyedDebris_02_body"
+    ],
+    "spawns": 12,
+    "kibelisk": {
+     "at": [
+      41962,
+      40371
+     ],
+     "m": 450,
+     "name": "EnvObjData_E_AR4_TeminonLanding_TeleportArtifact_001_desc",
+     "teleport": 1,
+     "to": [
+      44,
+      56715
+     ]
+    }
+   },
+   {
+    "npcId": 2600627,
+    "npc": "String_STR_M_AR4_DD_02_Kalnif_02_003_body",
+    "level": 46,
+    "chance": "100%",
+    "region": "Chaotic Outer Reshanta",
+    "map": "String_STR_Map_Abyss_Reshanta_D_body",
+    "mapId": 23,
+    "zones": [
+     "String_STR_Subzone_AR4_DestroyedDebris_02_body"
+    ],
+    "spawns": 8,
+    "kibelisk": {
+     "at": [
+      25175,
+      27930
+     ],
+     "m": 382,
+     "name": "EnvObjData_E_AR4_TeminonLanding_TeleportArtifact_001_desc",
+     "teleport": 1,
+     "to": [
+      44,
+      56715
+     ]
+    }
+   },
+   {
+    "npcId": 2600645,
+    "npc": "String_STR_M_AR4_BSZ_01_Kalnif_02_001_body",
+    "level": 46,
+    "chance": "100%",
+    "region": "Chaotic Outer Reshanta",
+    "map": "String_STR_Map_Abyss_Reshanta_D_body",
+    "mapId": 23,
+    "zones": [
+     "String_STR_Subzone_AR4_BlackShardZone_01_body"
+    ],
+    "spawns": 22,
+    "kibelisk": {
+     "at": [
+      -38462,
+      25567
+     ],
+     "m": 495,
+     "name": "EnvObjData_E_AR4_TeminonLanding_TeleportArtifact_001_desc",
+     "teleport": 1,
+     "to": [
+      44,
+      56715
+     ]
+    }
+   },
+   {
+    "npcId": 2600646,
+    "npc": "String_STR_M_AR4_BSZ_01_Kalnif_02_002_body",
+    "level": 46,
+    "chance": "100%",
+    "region": "Chaotic Outer Reshanta",
+    "map": "String_STR_Map_Abyss_Reshanta_D_body",
+    "mapId": 23,
+    "zones": [
+     "String_STR_Subzone_AR4_BlackShardZone_01_body"
+    ],
+    "spawns": 12,
+    "kibelisk": {
+     "at": [
+      -27935,
+      29372
+     ],
+     "m": 391,
+     "name": "EnvObjData_E_AR4_TeminonLanding_TeleportArtifact_001_desc",
+     "teleport": 1,
+     "to": [
+      44,
+      56715
+     ]
+    }
+   },
+   {
+    "npcId": 2600647,
+    "npc": "String_STR_M_AR4_BSZ_01_Kalnif_02_003_body",
+    "level": 46,
+    "chance": "100%",
+    "region": "Chaotic Outer Reshanta",
+    "map": "String_STR_Map_Abyss_Reshanta_D_body",
+    "mapId": 23,
+    "zones": [
+     "String_STR_Subzone_AR4_BlackShardZone_01_body"
+    ],
+    "spawns": 8,
+    "kibelisk": {
+     "at": [
+      -30057,
+      36674
+     ],
+     "m": 362,
+     "name": "EnvObjData_E_AR4_TeminonLanding_TeleportArtifact_001_desc",
+     "teleport": 1,
+     "to": [
+      44,
+      56715
+     ]
+    }
+   },
+   {
+    "npcId": 2600665,
+    "npc": "String_STR_M_AR4_BSZ_02_Kalnif_02_001_body",
+    "level": 46,
+    "chance": "100%",
+    "region": "Chaotic Outer Reshanta",
+    "map": "String_STR_Map_Abyss_Reshanta_D_body",
+    "mapId": 23,
+    "zones": [
+     "String_STR_Subzone_AR4_BlackShardZone_02_body"
+    ],
+    "spawns": 22,
+    "kibelisk": {
+     "at": [
+      39195,
+      -32091
+     ],
+     "m": 502,
+     "name": "EnvObjData_E_AR4_PrimumLanding_TeleportArtifact_001_desc",
+     "teleport": 1,
+     "to": [
+      45,
+      -63550
+     ]
+    }
+   },
+   {
+    "npcId": 2600666,
+    "npc": "String_STR_M_AR4_BSZ_02_Kalnif_02_002_body",
+    "level": 46,
+    "chance": "100%",
+    "region": "Chaotic Outer Reshanta",
+    "map": "String_STR_Map_Abyss_Reshanta_D_body",
+    "mapId": 23,
+    "zones": [
+     "String_STR_Subzone_AR4_BlackShardZone_02_body"
+    ],
+    "spawns": 12,
+    "kibelisk": {
+     "at": [
+      28669,
+      -35896
+     ],
+     "m": 398,
+     "name": "EnvObjData_E_AR4_PrimumLanding_TeleportArtifact_001_desc",
+     "teleport": 1,
+     "to": [
+      45,
+      -63550
+     ]
+    }
+   },
+   {
+    "npcId": 2600667,
+    "npc": "String_STR_M_AR4_BSZ_02_Kalnif_02_003_body",
+    "level": 46,
+    "chance": "100%",
+    "region": "Chaotic Outer Reshanta",
+    "map": "String_STR_Map_Abyss_Reshanta_D_body",
+    "mapId": 23,
+    "zones": [
+     "String_STR_Subzone_AR4_BlackShardZone_02_body"
+    ],
+    "spawns": 8,
+    "kibelisk": {
+     "at": [
+      30791,
+      -43198
+     ],
+     "m": 369,
+     "name": "EnvObjData_E_AR4_PrimumLanding_TeleportArtifact_001_desc",
+     "teleport": 1,
+     "to": [
+      45,
+      -63550
+     ]
+    }
    }
   ],
   "chests": [
@@ -8395,7 +9815,50 @@
   },
   "genus": "natura",
   "unreleased": false,
-  "drops": [],
+  "drops": [
+   {
+    "npcId": 2300804,
+    "npc": "String_STR_M_PD_BakronIsland_EarthEle_04_body",
+    "level": 54,
+    "chance": "100%",
+    "region": "Vakron Sky Island",
+    "map": "String_STR_Map_BakronIsland_body",
+    "mapId": 600072,
+    "zones": [
+     "String_STR_Subzone_BakronIsland_3_body"
+    ],
+    "spawns": 6,
+    "kibelisk": null
+   },
+   {
+    "npcId": 2310804,
+    "npc": "String_STR_M_PD_BakronIsland_EarthEle_04_body",
+    "level": 54,
+    "chance": "100%",
+    "region": "Vakron Sky Island",
+    "map": "String_STR_Map_BakronIsland_body",
+    "mapId": 600071,
+    "zones": [
+     "String_STR_Subzone_BakronIsland_3_body"
+    ],
+    "spawns": 3,
+    "kibelisk": null
+   },
+   {
+    "npcId": 2320804,
+    "npc": "String_STR_M_PD_BakronIsland_EarthEle_04_body",
+    "level": 70,
+    "chance": "100%",
+    "region": "Vakron Sky Island",
+    "map": "String_STR_Map_BakronIsland_body",
+    "mapId": 600073,
+    "zones": [
+     "String_STR_Subzone_BakronIsland_3_body"
+    ],
+    "spawns": 6,
+    "kibelisk": null
+   }
+  ],
   "chests": [
    {
     "name": "String_STR_ITEM_BOX_VEHICLESOUL_A_08_B_body",
@@ -8741,7 +10204,50 @@
   },
   "genus": "varian",
   "unreleased": false,
-  "drops": [],
+  "drops": [
+   {
+    "npcId": 2300106,
+    "npc": "String_STR_M_L1_I2_KraoElite_02_body",
+    "level": 45,
+    "chance": "100%",
+    "region": "Krao Cave",
+    "map": "String_STR_Map_Krao_Cave_body",
+    "mapId": 600001,
+    "zones": [
+     "String_STR_Map_Krao_Cave_body"
+    ],
+    "spawns": 1,
+    "kibelisk": null
+   },
+   {
+    "npcId": 2310106,
+    "npc": "String_STR_M_L1_I2_KraoElite_02_body",
+    "level": 22,
+    "chance": "100%",
+    "region": "Krao Cave",
+    "map": "String_STR_Map_Krao_Cave_body",
+    "mapId": 600002,
+    "zones": [
+     "String_STR_Map_Krao_Cave_body"
+    ],
+    "spawns": 1,
+    "kibelisk": null
+   },
+   {
+    "npcId": 2320106,
+    "npc": "String_STR_M_L1_I2_KraoElite_02_body",
+    "level": 68,
+    "chance": "100%",
+    "region": "Krao Cave",
+    "map": "String_STR_Map_Krao_Cave_body",
+    "mapId": 600004,
+    "zones": [
+     "String_STR_Map_Krao_Cave_body"
+    ],
+    "spawns": 1,
+    "kibelisk": null
+   }
+  ],
   "chests": [
    {
     "name": "String_STR_ITEM_BOX_VEHICLESOUL_A_09_B_body",
@@ -9026,6 +10532,51 @@
       28835
      ]
     }
+   },
+   {
+    "npcId": 2300304,
+    "npc": "String_STR_M_PD_Fire_Temple_OdSpider_02_body",
+    "level": 63,
+    "chance": "100%",
+    "region": "Fire Temple",
+    "map": "String_STR_Map_Fire_Temple_body",
+    "mapId": 600022,
+    "zones": [
+     "String_STR_Subzone_Fire_Temple_Cave2_body",
+     "String_STR_Subzone_Fire_Temple_Cave1_body"
+    ],
+    "spawns": 21,
+    "kibelisk": null
+   },
+   {
+    "npcId": 2310304,
+    "npc": "String_STR_M_PD_Fire_Temple_OdSpider_02_body",
+    "level": 37,
+    "chance": "100%",
+    "region": "Fire Temple",
+    "map": "String_STR_Map_Fire_Temple_body",
+    "mapId": 600021,
+    "zones": [
+     "String_STR_Subzone_Fire_Temple_Cave1_body",
+     "String_STR_Subzone_Fire_Temple_Cave2_body"
+    ],
+    "spawns": 17,
+    "kibelisk": null
+   },
+   {
+    "npcId": 2320304,
+    "npc": "String_STR_M_PD_Fire_Temple_OdSpider_02_body",
+    "level": 72,
+    "chance": "100%",
+    "region": "Fire Temple",
+    "map": "String_STR_Map_Fire_Temple_body",
+    "mapId": 600023,
+    "zones": [
+     "String_STR_Subzone_Fire_Temple_Cave2_body",
+     "String_STR_Subzone_Fire_Temple_Cave1_body"
+    ],
+    "spawns": 21,
+    "kibelisk": null
    }
   ],
   "chests": [
@@ -9614,6 +11165,51 @@
       -77322
      ]
     }
+   },
+   {
+    "npcId": 2300816,
+    "npc": "String_STR_M_PD_BakronIsland_Bee_01_002_body",
+    "level": 54,
+    "chance": "100%",
+    "region": "Vakron Sky Island",
+    "map": "String_STR_Map_BakronIsland_body",
+    "mapId": 600072,
+    "zones": [
+     "String_STR_Subzone_BakronIsland_1_body",
+     "String_STR_Subzone_BakronIsland_2_body"
+    ],
+    "spawns": 35,
+    "kibelisk": null
+   },
+   {
+    "npcId": 2310816,
+    "npc": "String_STR_M_PD_BakronIsland_Bee_01_002_body",
+    "level": 54,
+    "chance": "100%",
+    "region": "Vakron Sky Island",
+    "map": "String_STR_Map_BakronIsland_body",
+    "mapId": 600071,
+    "zones": [
+     "String_STR_Subzone_BakronIsland_1_body",
+     "String_STR_Subzone_BakronIsland_2_body"
+    ],
+    "spawns": 28,
+    "kibelisk": null
+   },
+   {
+    "npcId": 2320816,
+    "npc": "String_STR_M_PD_BakronIsland_Bee_01_002_body",
+    "level": 70,
+    "chance": "100%",
+    "region": "Vakron Sky Island",
+    "map": "String_STR_Map_BakronIsland_body",
+    "mapId": 600073,
+    "zones": [
+     "String_STR_Subzone_BakronIsland_1_body",
+     "String_STR_Subzone_BakronIsland_2_body"
+    ],
+    "spawns": 35,
+    "kibelisk": null
    }
   ],
   "chests": [
@@ -10609,6 +12205,34 @@
       -215117
      ]
     }
+   },
+   {
+    "npcId": 2300807,
+    "npc": "String_STR_M_PD_BakronIsland_EarthEleOd_01_body",
+    "level": 54,
+    "chance": "100%",
+    "region": "Vakron Sky Island",
+    "map": "String_STR_Map_BakronIsland_body",
+    "mapId": 600072,
+    "zones": [
+     "String_STR_Subzone_BakronIsland_2_body"
+    ],
+    "spawns": 1,
+    "kibelisk": null
+   },
+   {
+    "npcId": 2320807,
+    "npc": "String_STR_M_PD_BakronIsland_EarthEleOd_01_body",
+    "level": 70,
+    "chance": "100%",
+    "region": "Vakron Sky Island",
+    "map": "String_STR_Map_BakronIsland_body",
+    "mapId": 600073,
+    "zones": [
+     "String_STR_Subzone_BakronIsland_2_body"
+    ],
+    "spawns": 1,
+    "kibelisk": null
    }
   ],
   "chests": [
@@ -10903,6 +12527,50 @@
       -54866
      ]
     }
+   },
+   {
+    "npcId": 2300808,
+    "npc": "String_STR_M_PD_BakronIsland_Coradon_01_V01_body",
+    "level": 54,
+    "chance": "100%",
+    "region": "Vakron Sky Island",
+    "map": "String_STR_Map_BakronIsland_body",
+    "mapId": 600072,
+    "zones": [
+     "String_STR_Subzone_BakronIsland_1_body"
+    ],
+    "spawns": 12,
+    "kibelisk": null
+   },
+   {
+    "npcId": 2310808,
+    "npc": "String_STR_M_PD_BakronIsland_Coradon_01_V01_body",
+    "level": 54,
+    "chance": "100%",
+    "region": "Vakron Sky Island",
+    "map": "String_STR_Map_BakronIsland_body",
+    "mapId": 600071,
+    "zones": [
+     "String_STR_Subzone_BakronIsland_1_body",
+     "String_STR_Subzone_BakronIsland_2_body",
+     "String_STR_Subzone_BakronIsland_3_body"
+    ],
+    "spawns": 10,
+    "kibelisk": null
+   },
+   {
+    "npcId": 2320808,
+    "npc": "String_STR_M_PD_BakronIsland_Coradon_01_V01_body",
+    "level": 70,
+    "chance": "100%",
+    "region": "Vakron Sky Island",
+    "map": "String_STR_Map_BakronIsland_body",
+    "mapId": 600073,
+    "zones": [
+     "String_STR_Subzone_BakronIsland_1_body"
+    ],
+    "spawns": 12,
+    "kibelisk": null
    }
   ],
   "chests": [
@@ -11352,6 +13020,32 @@
      "to": [
       -4631,
       -106483
+     ]
+    }
+   },
+   {
+    "npcId": 2600686,
+    "npc": "String_STR_M_AR4_STI_BigMan_01_V02_001_body",
+    "level": 45,
+    "chance": "100%",
+    "region": "Chaotic Outer Reshanta",
+    "map": "String_STR_Map_Abyss_Reshanta_D_body",
+    "mapId": 23,
+    "zones": [
+     "String_STR_Subzone_AR4_SulfurTreeIsland_body"
+    ],
+    "spawns": 39,
+    "kibelisk": {
+     "at": [
+      -8896,
+      -76
+     ],
+     "m": 575,
+     "name": "EnvObjData_E_AR4_TeminonLanding_TeleportArtifact_001_desc",
+     "teleport": 1,
+     "to": [
+      44,
+      56715
      ]
     }
    }
@@ -11871,6 +13565,31 @@
       76629
      ]
     }
+   },
+   {
+    "npcId": 2600691,
+    "npc": "String_STR_M_AR4_STI_DranaVar_02_CV01_001_body",
+    "level": 46,
+    "region": "Chaotic Outer Reshanta",
+    "map": "String_STR_Map_Abyss_Reshanta_D_body",
+    "mapId": 23,
+    "zones": [
+     "String_STR_Subzone_AR4_SulfurTreeIsland_body"
+    ],
+    "spawns": 26,
+    "kibelisk": {
+     "at": [
+      2798,
+      -10728
+     ],
+     "m": 529,
+     "name": "EnvObjData_E_AR4_PrimumLanding_TeleportArtifact_001_desc",
+     "teleport": 1,
+     "to": [
+      45,
+      -63550
+     ]
+    }
    }
   ],
   "chests": [
@@ -11995,6 +13714,62 @@
       77640
      ]
     }
+   },
+   {
+    "npcId": 2330703,
+    "npc": "String_STR_M_PD_Arkanis_WaterEle_03_001_body",
+    "level": 56,
+    "chance": "100%",
+    "region": "Shattered Arkanis",
+    "map": "String_STR_Map_Arkanis_body",
+    "mapId": 600063,
+    "zones": [
+     "String_STR_Map_Arkanis_1_body"
+    ],
+    "spawns": 18,
+    "kibelisk": null
+   },
+   {
+    "npcId": 2350703,
+    "npc": "String_STR_M_PD_Arkanis_WaterEle_03_001_body",
+    "level": 60,
+    "chance": "100%",
+    "region": "Shattered Arkanis",
+    "map": "String_STR_Map_Arkanis_body",
+    "mapId": 600065,
+    "zones": [
+     "String_STR_Map_Arkanis_1_body"
+    ],
+    "spawns": 19,
+    "kibelisk": null
+   },
+   {
+    "npcId": 2353703,
+    "npc": "String_STR_M_PD_Arkanis_WaterEle_03_001_body",
+    "level": 64,
+    "chance": "100%",
+    "region": "Shattered Arkanis",
+    "map": "String_STR_Map_Arkanis_body",
+    "mapId": 600068,
+    "zones": [
+     "String_STR_Map_Arkanis_1_body"
+    ],
+    "spawns": 23,
+    "kibelisk": null
+   },
+   {
+    "npcId": 2356703,
+    "npc": "String_STR_M_PD_Arkanis_WaterEle_03_001_body",
+    "level": 68,
+    "chance": "100%",
+    "region": "Shattered Arkanis",
+    "map": "String_STR_Map_Arkanis_body",
+    "mapId": 610062,
+    "zones": [
+     "String_STR_Map_Arkanis_1_body"
+    ],
+    "spawns": 23,
+    "kibelisk": null
    }
   ],
   "chests": [
@@ -12204,6 +13979,50 @@
       47767
      ]
     }
+   },
+   {
+    "npcId": 2300422,
+    "npc": "String_STR_M_PD_Draupnir_AbyssSwarm_02_body",
+    "level": 45,
+    "chance": "100%",
+    "region": "Draupnir",
+    "map": "String_STR_Map_Draupnir_body",
+    "mapId": 600032,
+    "zones": [
+     "String_STR_Subzone_Draupnir_Subzone_1_body",
+     "String_STR_Subzone_Draupnir_Subzone_3_body"
+    ],
+    "spawns": 29,
+    "kibelisk": null
+   },
+   {
+    "npcId": 2310422,
+    "npc": "String_STR_M_PD_Draupnir_AbyssSwarm_02_body",
+    "level": 45,
+    "chance": "100%",
+    "region": "Draupnir",
+    "map": "String_STR_Map_Draupnir_body",
+    "mapId": 600031,
+    "zones": [
+     "String_STR_Subzone_Draupnir_Subzone_1_body"
+    ],
+    "spawns": 6,
+    "kibelisk": null
+   },
+   {
+    "npcId": 2320422,
+    "npc": "String_STR_M_PD_Draupnir_AbyssSwarm_02_body",
+    "level": 68,
+    "chance": "100%",
+    "region": "Draupnir",
+    "map": "String_STR_Map_Draupnir_body",
+    "mapId": 600033,
+    "zones": [
+     "String_STR_Subzone_Draupnir_Subzone_1_body",
+     "String_STR_Subzone_Draupnir_Subzone_3_body"
+    ],
+    "spawns": 29,
+    "kibelisk": null
    }
   ],
   "chests": [
@@ -12459,6 +14278,48 @@
       159811
      ]
     }
+   },
+   {
+    "npcId": 2300801,
+    "npc": "String_STR_M_PD_BakronIsland_EarthEle_01_body",
+    "level": 54,
+    "chance": "100%",
+    "region": "Vakron Sky Island",
+    "map": "String_STR_Map_BakronIsland_body",
+    "mapId": 600072,
+    "zones": [
+     "String_STR_Subzone_BakronIsland_1_body"
+    ],
+    "spawns": 25,
+    "kibelisk": null
+   },
+   {
+    "npcId": 2310801,
+    "npc": "String_STR_M_PD_BakronIsland_EarthEle_01_body",
+    "level": 54,
+    "chance": "100%",
+    "region": "Vakron Sky Island",
+    "map": "String_STR_Map_BakronIsland_body",
+    "mapId": 600071,
+    "zones": [
+     "String_STR_Subzone_BakronIsland_1_body"
+    ],
+    "spawns": 14,
+    "kibelisk": null
+   },
+   {
+    "npcId": 2320801,
+    "npc": "String_STR_M_PD_BakronIsland_EarthEle_01_body",
+    "level": 70,
+    "chance": "100%",
+    "region": "Vakron Sky Island",
+    "map": "String_STR_Map_BakronIsland_body",
+    "mapId": 600073,
+    "zones": [
+     "String_STR_Subzone_BakronIsland_1_body"
+    ],
+    "spawns": 25,
+    "kibelisk": null
    }
   ],
   "chests": [
@@ -12557,6 +14418,51 @@
       77640
      ]
     }
+   },
+   {
+    "npcId": 2300802,
+    "npc": "String_STR_M_PD_BakronIsland_EarthEle_02_body",
+    "level": 54,
+    "chance": "100%",
+    "region": "Vakron Sky Island",
+    "map": "String_STR_Map_BakronIsland_body",
+    "mapId": 600072,
+    "zones": [
+     "String_STR_Subzone_BakronIsland_1_body",
+     "String_STR_Subzone_BakronIsland_2_body"
+    ],
+    "spawns": 86,
+    "kibelisk": null
+   },
+   {
+    "npcId": 2310802,
+    "npc": "String_STR_M_PD_BakronIsland_EarthEle_02_body",
+    "level": 54,
+    "chance": "100%",
+    "region": "Vakron Sky Island",
+    "map": "String_STR_Map_BakronIsland_body",
+    "mapId": 600071,
+    "zones": [
+     "String_STR_Subzone_BakronIsland_1_body",
+     "String_STR_Subzone_BakronIsland_2_body"
+    ],
+    "spawns": 44,
+    "kibelisk": null
+   },
+   {
+    "npcId": 2320802,
+    "npc": "String_STR_M_PD_BakronIsland_EarthEle_02_body",
+    "level": 70,
+    "chance": "100%",
+    "region": "Vakron Sky Island",
+    "map": "String_STR_Map_BakronIsland_body",
+    "mapId": 600073,
+    "zones": [
+     "String_STR_Subzone_BakronIsland_1_body",
+     "String_STR_Subzone_BakronIsland_2_body"
+    ],
+    "spawns": 86,
+    "kibelisk": null
    }
   ],
   "chests": [
@@ -12655,6 +14561,51 @@
       77640
      ]
     }
+   },
+   {
+    "npcId": 2300803,
+    "npc": "String_STR_M_PD_BakronIsland_EarthEle_03_body",
+    "level": 54,
+    "chance": "100%",
+    "region": "Vakron Sky Island",
+    "map": "String_STR_Map_BakronIsland_body",
+    "mapId": 600072,
+    "zones": [
+     "String_STR_Subzone_BakronIsland_2_body",
+     "String_STR_Subzone_BakronIsland_3_body"
+    ],
+    "spawns": 71,
+    "kibelisk": null
+   },
+   {
+    "npcId": 2310803,
+    "npc": "String_STR_M_PD_BakronIsland_EarthEle_03_body",
+    "level": 54,
+    "chance": "100%",
+    "region": "Vakron Sky Island",
+    "map": "String_STR_Map_BakronIsland_body",
+    "mapId": 600071,
+    "zones": [
+     "String_STR_Subzone_BakronIsland_2_body",
+     "String_STR_Subzone_BakronIsland_3_body"
+    ],
+    "spawns": 47,
+    "kibelisk": null
+   },
+   {
+    "npcId": 2320803,
+    "npc": "String_STR_M_PD_BakronIsland_EarthEle_03_body",
+    "level": 70,
+    "chance": "100%",
+    "region": "Vakron Sky Island",
+    "map": "String_STR_Map_BakronIsland_body",
+    "mapId": 600073,
+    "zones": [
+     "String_STR_Subzone_BakronIsland_2_body",
+     "String_STR_Subzone_BakronIsland_3_body"
+    ],
+    "spawns": 71,
+    "kibelisk": null
    }
   ],
   "chests": [
@@ -12675,7 +14626,50 @@
   },
   "genus": "varian",
   "unreleased": false,
-  "drops": [],
+  "drops": [
+   {
+    "npcId": 2300313,
+    "npc": "String_STR_M_PD_Fire_Temple_Gargoyle_01_body",
+    "level": 63,
+    "chance": "100%",
+    "region": "Fire Temple",
+    "map": "String_STR_Map_Fire_Temple_body",
+    "mapId": 600022,
+    "zones": [
+     "String_STR_Subzone_Fire_Temple_Temple_body"
+    ],
+    "spawns": 18,
+    "kibelisk": null
+   },
+   {
+    "npcId": 2310313,
+    "npc": "String_STR_M_PD_Fire_Temple_Gargoyle_01_body",
+    "level": 37,
+    "chance": "100%",
+    "region": "Fire Temple",
+    "map": "String_STR_Map_Fire_Temple_body",
+    "mapId": 600021,
+    "zones": [
+     "String_STR_Subzone_Fire_Temple_Temple_body"
+    ],
+    "spawns": 12,
+    "kibelisk": null
+   },
+   {
+    "npcId": 2320313,
+    "npc": "String_STR_M_PD_Fire_Temple_Gargoyle_01_body",
+    "level": 72,
+    "chance": "100%",
+    "region": "Fire Temple",
+    "map": "String_STR_Map_Fire_Temple_body",
+    "mapId": 600023,
+    "zones": [
+     "String_STR_Subzone_Fire_Temple_Temple_body"
+    ],
+    "spawns": 18,
+    "kibelisk": null
+   }
+  ],
   "chests": [
    {
     "name": "String_STR_ITEM_BOX_VEHICLESOUL_A_09_B_body",
@@ -12746,6 +14740,62 @@
       159811
      ]
     }
+   },
+   {
+    "npcId": 2330701,
+    "npc": "String_STR_M_PD_Arkanis_WaterEle_01_001_body",
+    "level": 56,
+    "chance": "100%",
+    "region": "Shattered Arkanis",
+    "map": "String_STR_Map_Arkanis_body",
+    "mapId": 600063,
+    "zones": [
+     "String_STR_Map_Arkanis_1_body"
+    ],
+    "spawns": 21,
+    "kibelisk": null
+   },
+   {
+    "npcId": 2350701,
+    "npc": "String_STR_M_PD_Arkanis_WaterEle_01_001_body",
+    "level": 60,
+    "chance": "100%",
+    "region": "Shattered Arkanis",
+    "map": "String_STR_Map_Arkanis_body",
+    "mapId": 600065,
+    "zones": [
+     "String_STR_Map_Arkanis_1_body"
+    ],
+    "spawns": 22,
+    "kibelisk": null
+   },
+   {
+    "npcId": 2353701,
+    "npc": "String_STR_M_PD_Arkanis_WaterEle_01_001_body",
+    "level": 64,
+    "chance": "100%",
+    "region": "Shattered Arkanis",
+    "map": "String_STR_Map_Arkanis_body",
+    "mapId": 600068,
+    "zones": [
+     "String_STR_Map_Arkanis_1_body"
+    ],
+    "spawns": 24,
+    "kibelisk": null
+   },
+   {
+    "npcId": 2356701,
+    "npc": "String_STR_M_PD_Arkanis_WaterEle_01_001_body",
+    "level": 68,
+    "chance": "100%",
+    "region": "Shattered Arkanis",
+    "map": "String_STR_Map_Arkanis_body",
+    "mapId": 610062,
+    "zones": [
+     "String_STR_Map_Arkanis_1_body"
+    ],
+    "spawns": 24,
+    "kibelisk": null
    }
   ],
   "chests": [
@@ -12870,6 +14920,66 @@
       77640
      ]
     }
+   },
+   {
+    "npcId": 2330702,
+    "npc": "String_STR_M_PD_Arkanis_WaterEle_02_001_body",
+    "level": 56,
+    "chance": "100%",
+    "region": "Shattered Arkanis",
+    "map": "String_STR_Map_Arkanis_body",
+    "mapId": 600063,
+    "zones": [
+     "String_STR_Map_Arkanis_2_body",
+     "String_STR_Map_Arkanis_4_body"
+    ],
+    "spawns": 16,
+    "kibelisk": null
+   },
+   {
+    "npcId": 2350702,
+    "npc": "String_STR_M_PD_Arkanis_WaterEle_02_001_body",
+    "level": 60,
+    "chance": "100%",
+    "region": "Shattered Arkanis",
+    "map": "String_STR_Map_Arkanis_body",
+    "mapId": 600065,
+    "zones": [
+     "String_STR_Map_Arkanis_2_body",
+     "String_STR_Map_Arkanis_4_body"
+    ],
+    "spawns": 16,
+    "kibelisk": null
+   },
+   {
+    "npcId": 2353702,
+    "npc": "String_STR_M_PD_Arkanis_WaterEle_02_001_body",
+    "level": 64,
+    "chance": "100%",
+    "region": "Shattered Arkanis",
+    "map": "String_STR_Map_Arkanis_body",
+    "mapId": 600068,
+    "zones": [
+     "String_STR_Map_Arkanis_2_body",
+     "String_STR_Map_Arkanis_4_body"
+    ],
+    "spawns": 16,
+    "kibelisk": null
+   },
+   {
+    "npcId": 2356702,
+    "npc": "String_STR_M_PD_Arkanis_WaterEle_02_001_body",
+    "level": 68,
+    "chance": "100%",
+    "region": "Shattered Arkanis",
+    "map": "String_STR_Map_Arkanis_body",
+    "mapId": 610062,
+    "zones": [
+     "String_STR_Map_Arkanis_2_body",
+     "String_STR_Map_Arkanis_4_body"
+    ],
+    "spawns": 16,
+    "kibelisk": null
    }
   ],
   "chests": [
@@ -13086,6 +15196,78 @@
       145662
      ]
     }
+   },
+   {
+    "npcId": 2300900,
+    "npc": "String_STR_M_PD_FierceHornCave_Duduka_01_001_body",
+    "level": 63,
+    "chance": "100%",
+    "region": "Ferocious Horn Den",
+    "map": "String_STR_Map_HornCave_body",
+    "mapId": 600092,
+    "zones": [
+     "String_STR_Subzone_HornCave_3_body"
+    ],
+    "spawns": 20,
+    "kibelisk": null
+   },
+   {
+    "npcId": 2300917,
+    "npc": "String_STR_M_PD_FierceHornCave_Duduka_01_002_body",
+    "level": 63,
+    "chance": "100%",
+    "region": "Ferocious Horn Den",
+    "map": "String_STR_Map_HornCave_body",
+    "mapId": 600092,
+    "zones": [
+     "String_STR_Subzone_HornCave_1_body",
+     "String_STR_Subzone_HornCave_2_body"
+    ],
+    "spawns": 43,
+    "kibelisk": null
+   },
+   {
+    "npcId": 2310917,
+    "npc": "String_STR_M_PD_FierceHornCave_Duduka_01_002_body",
+    "level": 63,
+    "chance": "100%",
+    "region": "Ferocious Horn Den",
+    "map": "String_STR_Map_HornCave_body",
+    "mapId": 600091,
+    "zones": [
+     "String_STR_Subzone_HornCave_1_body"
+    ],
+    "spawns": 46,
+    "kibelisk": null
+   },
+   {
+    "npcId": 2320900,
+    "npc": "String_STR_M_PD_FierceHornCave_Duduka_01_001_body",
+    "level": 72,
+    "chance": "100%",
+    "region": "Ferocious Horn Den",
+    "map": "String_STR_Map_HornCave_body",
+    "mapId": 600093,
+    "zones": [
+     "String_STR_Subzone_HornCave_3_body"
+    ],
+    "spawns": 20,
+    "kibelisk": null
+   },
+   {
+    "npcId": 2320917,
+    "npc": "String_STR_M_PD_FierceHornCave_Duduka_01_002_body",
+    "level": 72,
+    "chance": "100%",
+    "region": "Ferocious Horn Den",
+    "map": "String_STR_Map_HornCave_body",
+    "mapId": 600093,
+    "zones": [
+     "String_STR_Subzone_HornCave_1_body",
+     "String_STR_Subzone_HornCave_2_body"
+    ],
+    "spawns": 43,
+    "kibelisk": null
    }
   ],
   "chests": [
@@ -13132,6 +15314,78 @@
       145662
      ]
     }
+   },
+   {
+    "npcId": 2300901,
+    "npc": "String_STR_M_PD_FierceHornCave_Duduka_02_001_body",
+    "level": 63,
+    "chance": "100%",
+    "region": "Ferocious Horn Den",
+    "map": "String_STR_Map_HornCave_body",
+    "mapId": 600092,
+    "zones": [
+     "String_STR_Subzone_HornCave_3_body"
+    ],
+    "spawns": 8,
+    "kibelisk": null
+   },
+   {
+    "npcId": 2300918,
+    "npc": "String_STR_M_PD_FierceHornCave_Duduka_02_002_body",
+    "level": 63,
+    "chance": "100%",
+    "region": "Ferocious Horn Den",
+    "map": "String_STR_Map_HornCave_body",
+    "mapId": 600092,
+    "zones": [
+     "String_STR_Subzone_HornCave_1_body",
+     "String_STR_Subzone_HornCave_2_body"
+    ],
+    "spawns": 20,
+    "kibelisk": null
+   },
+   {
+    "npcId": 2310918,
+    "npc": "String_STR_M_PD_FierceHornCave_Duduka_02_002_body",
+    "level": 63,
+    "chance": "100%",
+    "region": "Ferocious Horn Den",
+    "map": "String_STR_Map_HornCave_body",
+    "mapId": 600091,
+    "zones": [
+     "String_STR_Subzone_HornCave_1_body"
+    ],
+    "spawns": 30,
+    "kibelisk": null
+   },
+   {
+    "npcId": 2320901,
+    "npc": "String_STR_M_PD_FierceHornCave_Duduka_02_001_body",
+    "level": 72,
+    "chance": "100%",
+    "region": "Ferocious Horn Den",
+    "map": "String_STR_Map_HornCave_body",
+    "mapId": 600093,
+    "zones": [
+     "String_STR_Subzone_HornCave_3_body"
+    ],
+    "spawns": 8,
+    "kibelisk": null
+   },
+   {
+    "npcId": 2320918,
+    "npc": "String_STR_M_PD_FierceHornCave_Duduka_02_002_body",
+    "level": 72,
+    "chance": "100%",
+    "region": "Ferocious Horn Den",
+    "map": "String_STR_Map_HornCave_body",
+    "mapId": 600093,
+    "zones": [
+     "String_STR_Subzone_HornCave_1_body",
+     "String_STR_Subzone_HornCave_2_body"
+    ],
+    "spawns": 20,
+    "kibelisk": null
    }
   ],
   "chests": [
@@ -13477,6 +15731,31 @@
      "to": [
       124592,
       47767
+     ]
+    }
+   },
+   {
+    "npcId": 2600689,
+    "npc": "String_STR_M_AR4_STI_DranaVar_01_CV01_001_body",
+    "level": 46,
+    "region": "Chaotic Outer Reshanta",
+    "map": "String_STR_Map_Abyss_Reshanta_D_body",
+    "mapId": 23,
+    "zones": [
+     "String_STR_Subzone_AR4_SulfurTreeIsland_body"
+    ],
+    "spawns": 61,
+    "kibelisk": {
+     "at": [
+      2347,
+      -6473
+     ],
+     "m": 571,
+     "name": "EnvObjData_E_AR4_PrimumLanding_TeleportArtifact_001_desc",
+     "teleport": 1,
+     "to": [
+      45,
+      -63550
      ]
     }
    }
@@ -14010,6 +16289,65 @@
       77640
      ]
     }
+   },
+   {
+    "npcId": 2300306,
+    "npc": "String_STR_M_PD_Fire_Temple_FireEle_02_body",
+    "level": 63,
+    "chance": "100%",
+    "region": "Fire Temple",
+    "map": "String_STR_Map_Fire_Temple_body",
+    "mapId": 600022,
+    "zones": [
+     "String_STR_Subzone_Fire_Temple_Cave2_body",
+     "String_STR_Subzone_Fire_Temple_Cave1_body"
+    ],
+    "spawns": 47,
+    "kibelisk": null
+   },
+   {
+    "npcId": 2310306,
+    "npc": "String_STR_M_PD_Fire_Temple_FireEle_02_body",
+    "level": 37,
+    "chance": "100%",
+    "region": "Fire Temple",
+    "map": "String_STR_Map_Fire_Temple_body",
+    "mapId": 600021,
+    "zones": [
+     "String_STR_Subzone_Fire_Temple_Cave2_body",
+     "String_STR_Subzone_Fire_Temple_Cave1_body"
+    ],
+    "spawns": 34,
+    "kibelisk": null
+   },
+   {
+    "npcId": 2310316,
+    "npc": "String_STR_M_PD_Fire_Temple_FireEle_02_body",
+    "level": 37,
+    "chance": "100%",
+    "region": "Fire Temple",
+    "map": "String_STR_Map_Fire_Temple_body",
+    "mapId": 600021,
+    "zones": [
+     "String_STR_Subzone_Fire_Temple_Cave1_body"
+    ],
+    "spawns": 1,
+    "kibelisk": null
+   },
+   {
+    "npcId": 2320306,
+    "npc": "String_STR_M_PD_Fire_Temple_FireEle_02_body",
+    "level": 72,
+    "chance": "100%",
+    "region": "Fire Temple",
+    "map": "String_STR_Map_Fire_Temple_body",
+    "mapId": 600023,
+    "zones": [
+     "String_STR_Subzone_Fire_Temple_Cave2_body",
+     "String_STR_Subzone_Fire_Temple_Cave1_body"
+    ],
+    "spawns": 47,
+    "kibelisk": null
    }
   ],
   "chests": [
@@ -14283,6 +16621,206 @@
       -54866
      ]
     }
+   },
+   {
+    "npcId": 2600603,
+    "npc": "String_STR_M_AR4_DD_01_Rotan_01_001_body",
+    "level": 46,
+    "region": "Chaotic Outer Reshanta",
+    "map": "String_STR_Map_Abyss_Reshanta_D_body",
+    "mapId": 23,
+    "zones": [
+     "String_STR_Subzone_AR4_DestroyedDebris_01_body"
+    ],
+    "spawns": 10,
+    "kibelisk": {
+     "at": [
+      -53217,
+      -21769
+     ],
+     "m": 677,
+     "name": "EnvObjData_E_AR4_PrimumLanding_TeleportArtifact_001_desc",
+     "teleport": 1,
+     "to": [
+      45,
+      -63550
+     ]
+    }
+   },
+   {
+    "npcId": 2600604,
+    "npc": "String_STR_M_AR4_DD_01_Rotan_01_002_body",
+    "level": 46,
+    "region": "Chaotic Outer Reshanta",
+    "map": "String_STR_Map_Abyss_Reshanta_D_body",
+    "mapId": 23,
+    "zones": [
+     "String_STR_Subzone_AR4_DestroyedDebris_01_body"
+    ],
+    "spawns": 10,
+    "kibelisk": {
+     "at": [
+      -39841,
+      -42952
+     ],
+     "m": 449,
+     "name": "EnvObjData_E_AR4_PrimumLanding_TeleportArtifact_001_desc",
+     "teleport": 1,
+     "to": [
+      45,
+      -63550
+     ]
+    }
+   },
+   {
+    "npcId": 2600623,
+    "npc": "String_STR_M_AR4_DD_02_Rotan_01_001_body",
+    "level": 46,
+    "region": "Chaotic Outer Reshanta",
+    "map": "String_STR_Map_Abyss_Reshanta_D_body",
+    "mapId": 23,
+    "zones": [
+     "String_STR_Subzone_AR4_DestroyedDebris_02_body"
+    ],
+    "spawns": 10,
+    "kibelisk": {
+     "at": [
+      54000,
+      15717
+     ],
+     "m": 678,
+     "name": "EnvObjData_E_AR4_TeminonLanding_TeleportArtifact_001_desc",
+     "teleport": 1,
+     "to": [
+      44,
+      56715
+     ]
+    }
+   },
+   {
+    "npcId": 2600624,
+    "npc": "String_STR_M_AR4_DD_02_Rotan_01_002_body",
+    "level": 46,
+    "region": "Chaotic Outer Reshanta",
+    "map": "String_STR_Map_Abyss_Reshanta_D_body",
+    "mapId": 23,
+    "zones": [
+     "String_STR_Subzone_AR4_DestroyedDebris_02_body"
+    ],
+    "spawns": 10,
+    "kibelisk": {
+     "at": [
+      40624,
+      36900
+     ],
+     "m": 452,
+     "name": "EnvObjData_E_AR4_TeminonLanding_TeleportArtifact_001_desc",
+     "teleport": 1,
+     "to": [
+      44,
+      56715
+     ]
+    }
+   },
+   {
+    "npcId": 2600643,
+    "npc": "String_STR_M_AR4_BSZ_01_Rotan_01_001_body",
+    "level": 46,
+    "region": "Chaotic Outer Reshanta",
+    "map": "String_STR_Map_Abyss_Reshanta_D_body",
+    "mapId": 23,
+    "zones": [
+     "String_STR_Subzone_AR4_BlackShardZone_01_body"
+    ],
+    "spawns": 10,
+    "kibelisk": {
+     "at": [
+      -42907,
+      7290
+     ],
+     "m": 655,
+     "name": "EnvObjData_E_AR4_TeminonLanding_TeleportArtifact_001_desc",
+     "teleport": 1,
+     "to": [
+      44,
+      56715
+     ]
+    }
+   },
+   {
+    "npcId": 2600644,
+    "npc": "String_STR_M_AR4_BSZ_01_Rotan_01_002_body",
+    "level": 46,
+    "region": "Chaotic Outer Reshanta",
+    "map": "String_STR_Map_Abyss_Reshanta_D_body",
+    "mapId": 23,
+    "zones": [
+     "String_STR_Subzone_AR4_BlackShardZone_01_body"
+    ],
+    "spawns": 10,
+    "kibelisk": {
+     "at": [
+      -24168,
+      29466
+     ],
+     "m": 365,
+     "name": "EnvObjData_E_AR4_TeminonLanding_TeleportArtifact_001_desc",
+     "teleport": 1,
+     "to": [
+      44,
+      56715
+     ]
+    }
+   },
+   {
+    "npcId": 2600663,
+    "npc": "String_STR_M_AR4_BSZ_02_Rotan_01_001_body",
+    "level": 46,
+    "region": "Chaotic Outer Reshanta",
+    "map": "String_STR_Map_Abyss_Reshanta_D_body",
+    "mapId": 23,
+    "zones": [
+     "String_STR_Subzone_AR4_BlackShardZone_02_body"
+    ],
+    "spawns": 10,
+    "kibelisk": {
+     "at": [
+      43641,
+      -13814
+     ],
+     "m": 661,
+     "name": "EnvObjData_E_AR4_PrimumLanding_TeleportArtifact_001_desc",
+     "teleport": 1,
+     "to": [
+      45,
+      -63550
+     ]
+    }
+   },
+   {
+    "npcId": 2600664,
+    "npc": "String_STR_M_AR4_BSZ_02_Rotan_01_002_body",
+    "level": 46,
+    "region": "Chaotic Outer Reshanta",
+    "map": "String_STR_Map_Abyss_Reshanta_D_body",
+    "mapId": 23,
+    "zones": [
+     "String_STR_Subzone_AR4_BlackShardZone_02_body"
+    ],
+    "spawns": 10,
+    "kibelisk": {
+     "at": [
+      24902,
+      -35989
+     ],
+     "m": 371,
+     "name": "EnvObjData_E_AR4_PrimumLanding_TeleportArtifact_001_desc",
+     "teleport": 1,
+     "to": [
+      45,
+      -63550
+     ]
+    }
    }
   ],
   "chests": [
@@ -14329,6 +16867,48 @@
       47767
      ]
     }
+   },
+   {
+    "npcId": 2300915,
+    "npc": "String_STR_M_PD_FierceHornCave_AddShulack_03_001_body",
+    "level": 63,
+    "chance": "100%",
+    "region": "Ferocious Horn Den",
+    "map": "String_STR_Map_HornCave_body",
+    "mapId": 600092,
+    "zones": [
+     "String_STR_Subzone_HornCave_2_body"
+    ],
+    "spawns": 2,
+    "kibelisk": null
+   },
+   {
+    "npcId": 2310915,
+    "npc": "String_STR_M_PD_FierceHornCave_AddShulack_03_001_body",
+    "level": 63,
+    "chance": "100%",
+    "region": "Ferocious Horn Den",
+    "map": "String_STR_Map_HornCave_body",
+    "mapId": 600091,
+    "zones": [
+     "String_STR_Subzone_HornCave_2_body"
+    ],
+    "spawns": 9,
+    "kibelisk": null
+   },
+   {
+    "npcId": 2320915,
+    "npc": "String_STR_M_PD_FierceHornCave_AddShulack_03_001_body",
+    "level": 72,
+    "chance": "100%",
+    "region": "Ferocious Horn Den",
+    "map": "String_STR_Map_HornCave_body",
+    "mapId": 600093,
+    "zones": [
+     "String_STR_Subzone_HornCave_2_body"
+    ],
+    "spawns": 2,
+    "kibelisk": null
    }
   ],
   "chests": [
@@ -14551,7 +17131,50 @@
   },
   "genus": "fera",
   "unreleased": false,
-  "drops": [],
+  "drops": [
+   {
+    "npcId": 2300309,
+    "npc": "String_STR_M_PD_Fire_Temple_Balgest_01_body",
+    "level": 63,
+    "chance": "100%",
+    "region": "Fire Temple",
+    "map": "String_STR_Map_Fire_Temple_body",
+    "mapId": 600022,
+    "zones": [
+     "String_STR_Subzone_Fire_Temple_Cave1_body"
+    ],
+    "spawns": 10,
+    "kibelisk": null
+   },
+   {
+    "npcId": 2310309,
+    "npc": "String_STR_M_PD_Fire_Temple_Balgest_01_body",
+    "level": 37,
+    "chance": "100%",
+    "region": "Fire Temple",
+    "map": "String_STR_Map_Fire_Temple_body",
+    "mapId": 600021,
+    "zones": [
+     "String_STR_Subzone_Fire_Temple_Cave1_body"
+    ],
+    "spawns": 4,
+    "kibelisk": null
+   },
+   {
+    "npcId": 2320309,
+    "npc": "String_STR_M_PD_Fire_Temple_Balgest_01_body",
+    "level": 72,
+    "chance": "100%",
+    "region": "Fire Temple",
+    "map": "String_STR_Map_Fire_Temple_body",
+    "mapId": 600023,
+    "zones": [
+     "String_STR_Subzone_Fire_Temple_Cave1_body"
+    ],
+    "spawns": 10,
+    "kibelisk": null
+   }
+  ],
   "chests": [
    {
     "name": "String_STR_ITEM_BOX_VEHICLESOUL_A_07_B_body",
@@ -14596,6 +17219,100 @@
       52165
      ]
     }
+   },
+   {
+    "npcId": 2300404,
+    "npc": "String_STR_M_PD_Draupnir_NagaElite_03_01_body",
+    "level": 45,
+    "chance": "100%",
+    "region": "Draupnir",
+    "map": "String_STR_Map_Draupnir_body",
+    "mapId": 600032,
+    "zones": [
+     "String_STR_Subzone_Draupnir_Subzone_3_body",
+     "String_STR_Subzone_Draupnir_Subzone_1_body"
+    ],
+    "spawns": 3,
+    "kibelisk": null
+   },
+   {
+    "npcId": 2320404,
+    "npc": "String_STR_M_PD_Draupnir_NagaElite_03_01_body",
+    "level": 68,
+    "chance": "100%",
+    "region": "Draupnir",
+    "map": "String_STR_Map_Draupnir_body",
+    "mapId": 600033,
+    "zones": [
+     "String_STR_Subzone_Draupnir_Subzone_3_body",
+     "String_STR_Subzone_Draupnir_Subzone_1_body"
+    ],
+    "spawns": 3,
+    "kibelisk": null
+   },
+   {
+    "npcId": 2330705,
+    "npc": "String_STR_M_PD_Arkanis_NagaElite_03_001_body",
+    "level": 56,
+    "chance": "100%",
+    "region": "Shattered Arkanis",
+    "map": "String_STR_Map_Arkanis_body",
+    "mapId": 600063,
+    "zones": [
+     "String_STR_Map_Arkanis_4_body",
+     "String_STR_Map_Arkanis_1_body",
+     "String_STR_Map_Arkanis_2_body"
+    ],
+    "spawns": 8,
+    "kibelisk": null
+   },
+   {
+    "npcId": 2350705,
+    "npc": "String_STR_M_PD_Arkanis_NagaElite_03_001_body",
+    "level": 60,
+    "chance": "100%",
+    "region": "Shattered Arkanis",
+    "map": "String_STR_Map_Arkanis_body",
+    "mapId": 600065,
+    "zones": [
+     "String_STR_Map_Arkanis_4_body",
+     "String_STR_Map_Arkanis_1_body",
+     "String_STR_Map_Arkanis_2_body"
+    ],
+    "spawns": 8,
+    "kibelisk": null
+   },
+   {
+    "npcId": 2353705,
+    "npc": "String_STR_M_PD_Arkanis_NagaElite_03_001_body",
+    "level": 64,
+    "chance": "100%",
+    "region": "Shattered Arkanis",
+    "map": "String_STR_Map_Arkanis_body",
+    "mapId": 600068,
+    "zones": [
+     "String_STR_Map_Arkanis_4_body",
+     "String_STR_Map_Arkanis_1_body",
+     "String_STR_Map_Arkanis_2_body"
+    ],
+    "spawns": 8,
+    "kibelisk": null
+   },
+   {
+    "npcId": 2356705,
+    "npc": "String_STR_M_PD_Arkanis_NagaElite_03_001_body",
+    "level": 68,
+    "chance": "100%",
+    "region": "Shattered Arkanis",
+    "map": "String_STR_Map_Arkanis_body",
+    "mapId": 610062,
+    "zones": [
+     "String_STR_Map_Arkanis_4_body",
+     "String_STR_Map_Arkanis_1_body",
+     "String_STR_Map_Arkanis_2_body"
+    ],
+    "spawns": 8,
+    "kibelisk": null
    }
   ],
   "chests": [
@@ -14847,6 +17564,48 @@
       -36713
      ]
     }
+   },
+   {
+    "npcId": 2300921,
+    "npc": "String_STR_M_PD_FierceHornCave_Lufilini_01_V01_001_body",
+    "level": 63,
+    "chance": "100%",
+    "region": "Ferocious Horn Den",
+    "map": "String_STR_Map_HornCave_body",
+    "mapId": 600092,
+    "zones": [
+     "String_STR_Subzone_HornCave_1_body"
+    ],
+    "spawns": 14,
+    "kibelisk": null
+   },
+   {
+    "npcId": 2310921,
+    "npc": "String_STR_M_PD_FierceHornCave_Lufilini_01_V01_001_body",
+    "level": 63,
+    "chance": "100%",
+    "region": "Ferocious Horn Den",
+    "map": "String_STR_Map_HornCave_body",
+    "mapId": 600091,
+    "zones": [
+     "String_STR_Subzone_HornCave_1_body"
+    ],
+    "spawns": 12,
+    "kibelisk": null
+   },
+   {
+    "npcId": 2320921,
+    "npc": "String_STR_M_PD_FierceHornCave_Lufilini_01_V01_001_body",
+    "level": 72,
+    "chance": "100%",
+    "region": "Ferocious Horn Den",
+    "map": "String_STR_Map_HornCave_body",
+    "mapId": 600093,
+    "zones": [
+     "String_STR_Subzone_HornCave_1_body"
+    ],
+    "spawns": 14,
+    "kibelisk": null
    }
   ],
   "chests": [
@@ -15376,6 +18135,31 @@
       -54866
      ]
     }
+   },
+   {
+    "npcId": 2600687,
+    "npc": "String_STR_M_AR4_STI_Agrint_01_V01_001_body",
+    "level": 45,
+    "region": "Chaotic Outer Reshanta",
+    "map": "String_STR_Map_Abyss_Reshanta_D_body",
+    "mapId": 23,
+    "zones": [
+     "String_STR_Subzone_AR4_SulfurTreeIsland_body"
+    ],
+    "spawns": 23,
+    "kibelisk": {
+     "at": [
+      -8592,
+      1915
+     ],
+     "m": 555,
+     "name": "EnvObjData_E_AR4_TeminonLanding_TeleportArtifact_001_desc",
+     "teleport": 1,
+     "to": [
+      44,
+      56715
+     ]
+    }
    }
   ],
   "chests": [
@@ -15494,6 +18278,64 @@
       -82420
      ]
     }
+   },
+   {
+    "npcId": 2300305,
+    "npc": "String_STR_M_PD_Fire_Temple_FireEle_01_body",
+    "level": 63,
+    "chance": "100%",
+    "region": "Fire Temple",
+    "map": "String_STR_Map_Fire_Temple_body",
+    "mapId": 600022,
+    "zones": [
+     "String_STR_Subzone_Fire_Temple_Cave1_body",
+     "String_STR_Subzone_Fire_Temple_Cave2_body"
+    ],
+    "spawns": 37,
+    "kibelisk": null
+   },
+   {
+    "npcId": 2310305,
+    "npc": "String_STR_M_PD_Fire_Temple_FireEle_01_body",
+    "level": 37,
+    "chance": "100%",
+    "region": "Fire Temple",
+    "map": "String_STR_Map_Fire_Temple_body",
+    "mapId": 600021,
+    "zones": [
+     "String_STR_Subzone_Fire_Temple_Cave2_body"
+    ],
+    "spawns": 30,
+    "kibelisk": null
+   },
+   {
+    "npcId": 2310315,
+    "npc": "String_STR_M_PD_Fire_Temple_FireEle_01_body",
+    "level": 37,
+    "chance": "100%",
+    "region": "Fire Temple",
+    "map": "String_STR_Map_Fire_Temple_body",
+    "mapId": 600021,
+    "zones": [
+     "String_STR_Subzone_Fire_Temple_Cave1_body"
+    ],
+    "spawns": 2,
+    "kibelisk": null
+   },
+   {
+    "npcId": 2320305,
+    "npc": "String_STR_M_PD_Fire_Temple_FireEle_01_body",
+    "level": 72,
+    "chance": "100%",
+    "region": "Fire Temple",
+    "map": "String_STR_Map_Fire_Temple_body",
+    "mapId": 600023,
+    "zones": [
+     "String_STR_Subzone_Fire_Temple_Cave1_body",
+     "String_STR_Subzone_Fire_Temple_Cave2_body"
+    ],
+    "spawns": 37,
+    "kibelisk": null
    }
   ],
   "chests": [

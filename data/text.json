@@ -35,7 +35,7 @@
   "en": "Guardian Lord Nahma"
  },
  "String_STR_M_AR1_WSA_ELEKING_01_V02_001_body": {
-  "pt": "Rei dos Espíritos Argo",
+  "pt": "Argo, Rei dos Espíritos",
   "en": "Argo, the Spirit King"
  },
  "String_STR_M_AR1_WSA_ELEKING_01_V02_002_body": {
@@ -209,7 +209,7 @@
   "en": "Furious Saursus"
  },
  "String_STR_M_L1_VF_KrallElite_Named_01_body": {
-  "pt": "Combatente Insano Kusan",
+  "pt": "Kusan, Combatente Insano",
   "en": "Kusan the Mad Gladiator"
  },
  "String_STR_M_L1_VF_KrallElite_Named_02_body": {
@@ -241,6 +241,14 @@
  "EnvObjData_E_AR1_TeminonLanding_TeleportArtifact_001_desc": {
   "pt": "Raiz Oeste de Latesran",
   "en": "Latesran Western Root"
+ },
+ "EnvObjData_E_AR4_PrimumLanding_TeleportArtifact_001_desc": {
+  "pt": "Fortaleza Krotan",
+  "en": "Krotan Fortress"
+ },
+ "EnvObjData_E_AR4_TeminonLanding_TeleportArtifact_001_desc": {
+  "pt": "Fortaleza Dukysas",
+  "en": "Dukysas Fortress"
  },
  "EnvObjData_E_D1_AbandonedCampsite_TeleportArtifact_001_desc": {
   "pt": "Acampamento Abandonado",
@@ -1606,6 +1614,154 @@
   "pt": "Berserker Varg",
   "en": "Varg Berserker"
  },
+ "String_STR_M_AR4_BSZ_01_AbyssSwarm_01_001_body": {
+  "pt": "Enxame do Abismo",
+  "en": "Abyss Swarm"
+ },
+ "String_STR_M_AR4_BSZ_01_Kalnif_02_001_body": {
+  "pt": "Karnif Krall Makarah",
+  "en": "Makarah Krall Karnif"
+ },
+ "String_STR_M_AR4_BSZ_01_Kalnif_02_002_body": {
+  "pt": "Karnif Krall Makarah",
+  "en": "Makarah Krall Karnif"
+ },
+ "String_STR_M_AR4_BSZ_01_Kalnif_02_003_body": {
+  "pt": "Karnif Krall Makarah",
+  "en": "Makarah Krall Karnif"
+ },
+ "String_STR_M_AR4_BSZ_01_Neuth_02_001_body": {
+  "pt": "Klaw do Abismo",
+  "en": "Abyss Klaw"
+ },
+ "String_STR_M_AR4_BSZ_01_Rotan_01_001_body": {
+  "pt": "Rotan Enferrujado do Abismo",
+  "en": "Abyss Rusty Rotan"
+ },
+ "String_STR_M_AR4_BSZ_01_Rotan_01_002_body": {
+  "pt": "Rotan Enferrujado do Abismo",
+  "en": "Abyss Rusty Rotan"
+ },
+ "String_STR_M_AR4_BSZ_02_AbyssSwarm_01_001_body": {
+  "pt": "Enxame do Abismo",
+  "en": "Abyss Swarm"
+ },
+ "String_STR_M_AR4_BSZ_02_Kalnif_02_001_body": {
+  "pt": "Karnif Krall Makarah",
+  "en": "Makarah Krall Karnif"
+ },
+ "String_STR_M_AR4_BSZ_02_Kalnif_02_002_body": {
+  "pt": "Karnif Krall Makarah",
+  "en": "Makarah Krall Karnif"
+ },
+ "String_STR_M_AR4_BSZ_02_Kalnif_02_003_body": {
+  "pt": "Karnif Krall Makarah",
+  "en": "Makarah Krall Karnif"
+ },
+ "String_STR_M_AR4_BSZ_02_Neuth_02_001_body": {
+  "pt": "Klaw do Abismo",
+  "en": "Abyss Klaw"
+ },
+ "String_STR_M_AR4_BSZ_02_Rotan_01_001_body": {
+  "pt": "Rotan Enferrujado do Abismo",
+  "en": "Abyss Rusty Rotan"
+ },
+ "String_STR_M_AR4_BSZ_02_Rotan_01_002_body": {
+  "pt": "Rotan Enferrujado do Abismo",
+  "en": "Abyss Rusty Rotan"
+ },
+ "String_STR_M_AR4_DD_01_AbyssSwarm_01_001_body": {
+  "pt": "Enxame do Abismo",
+  "en": "Abyss Swarm"
+ },
+ "String_STR_M_AR4_DD_01_Kalnif_02_001_body": {
+  "pt": "Karnif Krall de Chandala",
+  "en": "Chandala Krall Karnif"
+ },
+ "String_STR_M_AR4_DD_01_Kalnif_02_002_body": {
+  "pt": "Karnif Krall de Chandala",
+  "en": "Chandala Krall Karnif"
+ },
+ "String_STR_M_AR4_DD_01_Kalnif_02_003_body": {
+  "pt": "Karnif Krall de Chandala",
+  "en": "Chandala Krall Karnif"
+ },
+ "String_STR_M_AR4_DD_01_Neuth_02_001_body": {
+  "pt": "Klaw do Abismo",
+  "en": "Abyss Klaw"
+ },
+ "String_STR_M_AR4_DD_01_Rotan_01_001_body": {
+  "pt": "Rotan Enferrujado do Abismo",
+  "en": "Abyss Rusty Rotan"
+ },
+ "String_STR_M_AR4_DD_01_Rotan_01_002_body": {
+  "pt": "Rotan Enferrujado do Abismo",
+  "en": "Abyss Rusty Rotan"
+ },
+ "String_STR_M_AR4_DD_02_AbyssSwarm_01_001_body": {
+  "pt": "Enxame do Abismo",
+  "en": "Abyss Swarm"
+ },
+ "String_STR_M_AR4_DD_02_Kalnif_02_001_body": {
+  "pt": "Karnif Krall de Chandala",
+  "en": "Chandala Krall Karnif"
+ },
+ "String_STR_M_AR4_DD_02_Kalnif_02_002_body": {
+  "pt": "Karnif Krall de Chandala",
+  "en": "Chandala Krall Karnif"
+ },
+ "String_STR_M_AR4_DD_02_Kalnif_02_003_body": {
+  "pt": "Karnif Krall de Chandala",
+  "en": "Chandala Krall Karnif"
+ },
+ "String_STR_M_AR4_DD_02_Neuth_02_001_body": {
+  "pt": "Klaw do Abismo",
+  "en": "Abyss Klaw"
+ },
+ "String_STR_M_AR4_DD_02_Rotan_01_001_body": {
+  "pt": "Rotan Enferrujado do Abismo",
+  "en": "Abyss Rusty Rotan"
+ },
+ "String_STR_M_AR4_DD_02_Rotan_01_002_body": {
+  "pt": "Rotan Enferrujado do Abismo",
+  "en": "Abyss Rusty Rotan"
+ },
+ "String_STR_M_AR4_STI_AbyssSwarm_01_001_body": {
+  "pt": "Enxame do Abismo",
+  "en": "Abyss Swarm"
+ },
+ "String_STR_M_AR4_STI_Agrint_01_V01_001_body": {
+  "pt": "Árvore Avarenta de Drana do Abismo",
+  "en": "Abyss Drana Greedwillow"
+ },
+ "String_STR_M_AR4_STI_BigMan_01_V02_001_body": {
+  "pt": "Aberração de Drana do Abismo",
+  "en": "Abyss Drana Mutant"
+ },
+ "String_STR_M_AR4_STI_DranaVar_01_CV01_001_body": {
+  "pt": "Aberração de Drana do Abismo",
+  "en": "Abyss Drana Mutant"
+ },
+ "String_STR_M_AR4_STI_DranaVar_02_CV01_001_body": {
+  "pt": "Aberração Gigante de Drana do Abismo",
+  "en": "Abyss Drana Giant Mutant"
+ },
+ "String_STR_M_AR4_STI_Fish_01_V01_001_body": {
+  "pt": "Skama de Drana do Abismo",
+  "en": "Abyss Drana Skama"
+ },
+ "String_STR_M_AR4_STI_NagaElite_04_001_body": {
+  "pt": "Pretoriano Nagarante Unavarun",
+  "en": "Unavarun Nagarant Praetorian"
+ },
+ "String_STR_M_AR4_STI_Neuth_01_001_body": {
+  "pt": "Mutação de Klaw do Abismo",
+  "en": "Abyss Mutated Klaw"
+ },
+ "String_STR_M_AR4_STI_Slime_02_001_body": {
+  "pt": "Slime de Drana do Abismo",
+  "en": "Abyss Drana Slime"
+ },
  "String_STR_M_Cherubim_03_body": {
   "en": "Kerubiel"
  },
@@ -2669,9 +2825,21 @@
   "pt": "Skama do Lago",
   "en": "Lake Skama"
  },
+ "String_STR_M_L1_I2_KraoElite_01_body": {
+  "pt": "Aberração de Krao",
+  "en": "Krao Mutant"
+ },
+ "String_STR_M_L1_I2_KraoElite_02_body": {
+  "pt": "Guardião do Selo Krao",
+  "en": "Krao Seal Guardian"
+ },
  "String_STR_M_L1_I2_KraoElite_03_body": {
   "pt": "Harcon Aprimorado",
   "en": "Enhanced Harcon"
+ },
+ "String_STR_M_L1_I2_KraoWar_01_body": {
+  "pt": "Cobaia de Krao Aprimorada",
+  "en": "Enhanced Krao Test Subject"
  },
  "String_STR_M_L1_IoC_AbyssSwarm_01_CV01_001_body": {
   "pt": "Enxame de Drana Escarlate",
@@ -3057,6 +3225,74 @@
   "pt": "Fungie de Chapéu Vermelho",
   "en": "Red Cap Fungie"
  },
+ "String_STR_M_PD_Arkanis_NagaElite_03_001_body": {
+  "pt": "Sacerdote de Elite de Arcanis",
+  "en": "Arkanis Elite Priest"
+ },
+ "String_STR_M_PD_Arkanis_WaterEle_01_001_body": {
+  "pt": "Espírito da Água Fragmentado",
+  "en": "Shattered Water Spirit"
+ },
+ "String_STR_M_PD_Arkanis_WaterEle_02_001_body": {
+  "pt": "Espírito da Água Sussurrante",
+  "en": "Whispering Water Spirit"
+ },
+ "String_STR_M_PD_Arkanis_WaterEle_03_001_body": {
+  "pt": "Espírito da Água Furioso",
+  "en": "Enraged Water Spirit"
+ },
+ "String_STR_M_PD_Arkanis_WaterEle_04_body": {
+  "pt": "Espírito da Água do Vazio",
+  "en": "Void Water Spirit"
+ },
+ "String_STR_M_PD_BakronIsland_Bee_01_001_body": {
+  "pt": "Abelha Rainha Feroz",
+  "en": "Ferocious Queen Bee"
+ },
+ "String_STR_M_PD_BakronIsland_Bee_01_002_body": {
+  "pt": "Abelha Gigante",
+  "en": "Giant Honeybee"
+ },
+ "String_STR_M_PD_BakronIsland_Coradon_01_V01_body": {
+  "pt": "Coradon da Floresta",
+  "en": "Forest Coradon"
+ },
+ "String_STR_M_PD_BakronIsland_EarthEleOd_01_body": {
+  "pt": "Espírito da Rocha de Od",
+  "en": "Odyle Stone Spirit"
+ },
+ "String_STR_M_PD_BakronIsland_EarthEle_01_body": {
+  "pt": "Espírito da Rocha",
+  "en": "Rock Spirit"
+ },
+ "String_STR_M_PD_BakronIsland_EarthEle_02_body": {
+  "pt": "Espírito da Terra",
+  "en": "Earth Spirit"
+ },
+ "String_STR_M_PD_BakronIsland_EarthEle_03_body": {
+  "pt": "Espírito da Rocha Furioso",
+  "en": "Enraged Rock Spirit"
+ },
+ "String_STR_M_PD_BakronIsland_EarthEle_04_body": {
+  "pt": "Espírito da Terra Furioso",
+  "en": "Enraged Earth Spirit"
+ },
+ "String_STR_M_PD_DeusCenter_KrallPrst_01_body": {
+  "pt": "Curandeiro Krall Modificado",
+  "en": "Modified Krall Healer"
+ },
+ "String_STR_M_PD_DeusCenter_KrallReinforcedWarrior_01_body": {
+  "pt": "Combatente Krall Modificado",
+  "en": "Modified Krall Combatant"
+ },
+ "String_STR_M_PD_Draupnir_AbyssSwarm_01_body": {
+  "pt": "Insetoide Abissal Devorador de Od",
+  "en": "Odyle-eating Abyss Insectoid"
+ },
+ "String_STR_M_PD_Draupnir_AbyssSwarm_02_body": {
+  "pt": "Verme do Vazio Faminto",
+  "en": "Hungry Void Insectoid"
+ },
  "String_STR_M_PD_Draupnir_NagaElite_01_body": {
   "pt": "Lakshmi Onírica",
   "en": "Phantasmal Lakshmi"
@@ -3065,21 +3301,137 @@
   "pt": "Predador Saraswati",
   "en": "Predator Saraswati"
  },
+ "String_STR_M_PD_Draupnir_NagaElite_03_01_body": {
+  "pt": "Sacerdote Naga",
+  "en": "Naga Priest"
+ },
+ "String_STR_M_PD_Draupnir_NagaElite_04_01_body": {
+  "pt": "Guerreiro Guardião Nagarante",
+  "en": "Nagarant Guardian Warrior"
+ },
+ "String_STR_M_PD_Draupnir_Neuth_01_body": {
+  "pt": "Limpador Klaw",
+  "en": "Klaw Janitor"
+ },
+ "String_STR_M_PD_FierceHornCave_AddShulack_03_001_body": {
+  "pt": "Mutação de Carreteiro Shulack",
+  "en": "Mutated Shulak Cart Worker"
+ },
+ "String_STR_M_PD_FierceHornCave_Crab_01_body": {
+  "pt": "Caranguejo de Musgo Abissal",
+  "en": "Abyssal Moss Crab"
+ },
+ "String_STR_M_PD_FierceHornCave_Duduka_01_001_body": {
+  "pt": "Trabalhador Duduka Invocado",
+  "en": "Summoned Duduka Worker"
+ },
+ "String_STR_M_PD_FierceHornCave_Duduka_01_002_body": {
+  "pt": "Trabalhador Duduka Feroz",
+  "en": "Ferocious Duduka Worker"
+ },
+ "String_STR_M_PD_FierceHornCave_Duduka_02_001_body": {
+  "pt": "Soldado Fundeiro Duduka Invocado",
+  "en": "Summoned Duduka Slinger"
+ },
+ "String_STR_M_PD_FierceHornCave_Duduka_02_002_body": {
+  "pt": "Atirador Duduka Feroz",
+  "en": "Ferocious Duduka Slinger"
+ },
+ "String_STR_M_PD_FierceHornCave_Lufilini_01_V01_001_body": {
+  "pt": "Lupyllini Abissal",
+  "en": "Abyssal Lupyllini"
+ },
  "String_STR_M_PD_Fire_Temple_AshGuard_01_body": {
   "pt": "Murute da Fumaça Negra",
   "en": "Black Smoke Murute"
+ },
+ "String_STR_M_PD_Fire_Temple_Balgest_01_body": {
+  "pt": "Balgest da Flama",
+  "en": "Flame Barghest"
+ },
+ "String_STR_M_PD_Fire_Temple_FireEle_01_body": {
+  "pt": "Espírito da Fagulha",
+  "en": "Spark Spirit"
+ },
+ "String_STR_M_PD_Fire_Temple_FireEle_02_body": {
+  "pt": "Espírito da Flama",
+  "en": "Flame Spirit"
+ },
+ "String_STR_M_PD_Fire_Temple_FireEle_03_body": {
+  "pt": "Espírito da Fagulha Implacável",
+  "en": "Merciless Spark Spirit"
+ },
+ "String_STR_M_PD_Fire_Temple_FireEle_04_body": {
+  "pt": "Espírito da Flama Implacável",
+  "en": "Merciless Flame Spirit"
  },
  "String_STR_M_PD_Fire_Temple_FireGuard_01_body": {
   "pt": "Ignus da Chama Vermelha",
   "en": "Red Spark Ignus"
  },
+ "String_STR_M_PD_Fire_Temple_Gargoyle_01_body": {
+  "pt": "Estátua Guardiã da Pedra das Chamas",
+  "en": "Flame Stone Guardian Statue"
+ },
+ "String_STR_M_PD_Fire_Temple_OdSpider_02_body": {
+  "pt": "Aranha de Lava",
+  "en": "Lava Spider"
+ },
  "String_STR_M_PD_Fire_Temple_Rotan_01_body": {
   "pt": "Rotan da Lâmina Prateada",
   "en": "Silver Blade Rotan"
  },
+ "String_STR_M_PD_UC_Conuti_01_body": {
+  "pt": "Konutin Manipulado",
+  "en": "Brainwashed Konutin"
+ },
+ "String_STR_M_PD_UC_OwlSoldier_02_body": {
+  "pt": "Mago Urugugu",
+  "en": "Urugugu Mage"
+ },
+ "String_STR_M_PD_UC_OwlSoldier_06_body": {
+  "pt": "Combatente Urugugu",
+  "en": "Urugugu Brawler"
+ },
+ "String_STR_M_PD_UC_Pino_01_body": {
+  "pt": "Pino Enfeitiçado",
+  "en": "Deceived Pino"
+ },
+ "String_STR_M_PD_UC_Pino_02_body": {
+  "pt": "Pino Furioso",
+  "en": "Furious Pino"
+ },
+ "String_STR_Map_Abyss_Reshanta_D_body": {
+  "pt": "Piso Exterior da Reshanta do Caos",
+  "en": "Chaotic Outer Reshanta"
+ },
+ "String_STR_Map_Arkanis_1_body": {
+  "pt": "Templo Divino Aéreo Despedaçado",
+  "en": "Shattered Floating Temple"
+ },
+ "String_STR_Map_Arkanis_2_body": {
+  "pt": "Corredor Desmoronado",
+  "en": "Collapsed Corridor"
+ },
+ "String_STR_Map_Arkanis_4_body": {
+  "pt": "Praça Inclinada",
+  "en": "Slanted Plaza"
+ },
+ "String_STR_Map_Arkanis_body": {
+  "pt": "Arcanis Despedaçada",
+  "en": "Shattered Arkanis"
+ },
+ "String_STR_Map_BakronIsland_body": {
+  "pt": "Ilha Aérea de Vakron",
+  "en": "Vakron Sky Island"
+ },
  "String_STR_Map_ConqueredTerritory_L_R1_body": {
   "pt": "Acampamento dos Desertores",
   "en": "Deserter Encampment"
+ },
+ "String_STR_Map_DeusCenter_body": {
+  "pt": "Base de Pesquisa Deus",
+  "en": "Deus Research Base"
  },
  "String_STR_Map_Draupnir_body": {
   "en": "Draupnir"
@@ -3088,13 +3440,41 @@
   "pt": "Templo Divino do Fogo",
   "en": "Fire Temple"
  },
+ "String_STR_Map_HornCave_body": {
+  "pt": "Gruta do Chifre Feroz",
+  "en": "Ferocious Horn Den"
+ },
  "String_STR_Map_Krao_Cave_body": {
   "pt": "Caverna de Krao",
   "en": "Krao Cave"
  },
+ "String_STR_Map_Urugugu_Canyon_body": {
+  "pt": "Desfiladeiro de Urugugu",
+  "en": "Urugugu Canyon"
+ },
  "String_STR_Map_World_L_A_SpiritsRetreat_01_body": {
   "pt": "Recanto dos Espíritos",
   "en": "Spirit's Rest"
+ },
+ "String_STR_Subzone_AR4_BlackShardZone_01_body": {
+  "pt": "Local da Queda Sul da Terra Rachada",
+  "en": "Fractured Southern Crash Site"
+ },
+ "String_STR_Subzone_AR4_BlackShardZone_02_body": {
+  "pt": "Local da Queda Norte da Terra Rachada",
+  "en": "Fractured Northern Crash Site"
+ },
+ "String_STR_Subzone_AR4_DestroyedDebris_01_body": {
+  "pt": "Remanentes do Norte da Fortaleza La Miren",
+  "en": "La Miren Fortress Northern Remnants"
+ },
+ "String_STR_Subzone_AR4_DestroyedDebris_02_body": {
+  "pt": "Remanentes do Sul da Fortaleza La Miren",
+  "en": "La Miren Fortress Southern Remnants"
+ },
+ "String_STR_Subzone_AR4_SulfurTreeIsland_body": {
+  "pt": "Ilha da Coroa de Espinhos Vermelhos",
+  "en": "Red Thorn Crown Isle"
  },
  "String_STR_Subzone_AltamiaHighland_Eastern_body": {
   "pt": "Leste do Planalto de Altamia",
@@ -3111,6 +3491,18 @@
  "String_STR_Subzone_Altamiacanyon_body": {
   "pt": "Desfiladeiro de Altamia",
   "en": "Altamia Canyon"
+ },
+ "String_STR_Subzone_BakronIsland_1_body": {
+  "pt": "Campina Aérea",
+  "en": "Sky Plains"
+ },
+ "String_STR_Subzone_BakronIsland_2_body": {
+  "pt": "Arquipélago das Rochas",
+  "en": "Boulder Islands"
+ },
+ "String_STR_Subzone_BakronIsland_3_body": {
+  "pt": "Ilha de Thamon",
+  "en": "Thamon Island"
  },
  "String_STR_Subzone_BasfeltRuins_body": {
   "pt": "Ruínas de Basfelt",
@@ -3188,6 +3580,22 @@
   "pt": "Terras do Templo Divino Destruído",
   "en": "Destroyed Temple Site"
  },
+ "String_STR_Subzone_DeusCenter_1_body": {
+  "pt": "Ruínas do Laboratório Aéreo",
+  "en": "Aerial Research Center Ruins"
+ },
+ "String_STR_Subzone_DeusCenter_2_body": {
+  "pt": "Sala de Criação de Od Sintético",
+  "en": "Pseudo-Odyle Workshop"
+ },
+ "String_STR_Subzone_DeusCenter_6_body": {
+  "pt": "Ilha Aérea Desmoronada",
+  "en": "Collapsed Sky Island"
+ },
+ "String_STR_Subzone_DeusCenter_7_body": {
+  "pt": "Ilha Aérea Submersa na Tempestade",
+  "en": "Storm-Battered Sky Island"
+ },
  "String_STR_Subzone_Dragon_Garrision_D1_1_body": {
   "pt": "Unidade de Vigilância Externa do Sacrário",
   "en": "Sanctum Outskirts Watch"
@@ -3259,9 +3667,17 @@
   "pt": "Colina da Batalha Feroz",
   "en": "Battlescar Mound"
  },
+ "String_STR_Subzone_Fire_Temple_Cave1_body": {
+  "pt": "Caminho da Expiação",
+  "en": "Path of Atonement"
+ },
  "String_STR_Subzone_Fire_Temple_Cave2_body": {
   "pt": "Templo Divino Ardente",
   "en": "Burning Temple"
+ },
+ "String_STR_Subzone_Fire_Temple_Temple_body": {
+  "pt": "Corredor de Fogo",
+  "en": "Fire Corridor"
  },
  "String_STR_Subzone_FugitiveVillage_body": {
   "pt": "Vila dos Foragidos",
@@ -3274,6 +3690,18 @@
  "String_STR_Subzone_GarrisonTerritory_L1_R2_body": {
   "pt": "Esconderijo de Romlon",
   "en": "Romlon's Hideout"
+ },
+ "String_STR_Subzone_HornCave_1_body": {
+  "pt": "Posto de Vigia Feral",
+  "en": "Fera Surveillance Site"
+ },
+ "String_STR_Subzone_HornCave_2_body": {
+  "pt": "Abisso Cintilante",
+  "en": "Twinkling Abyss"
+ },
+ "String_STR_Subzone_HornCave_3_body": {
+  "pt": "Altar do Réquiem",
+  "en": "Requiem Altar"
  },
  "String_STR_Subzone_IdunsLake_body": {
   "pt": "Lago de Idun",
@@ -3406,6 +3834,18 @@
  "String_STR_Subzone_UnnamedCemetery_body": {
   "pt": "Cemitério Sem Nome",
   "en": "Nameless Cemetery"
+ },
+ "String_STR_Subzone_Urugugu_Canyon_1_body": {
+  "pt": "Aldeia Urugugu",
+  "en": "Urugugu Village"
+ },
+ "String_STR_Subzone_Urugugu_Canyon_2_body": {
+  "pt": "Vale dos Ventos",
+  "en": "Windy Valley"
+ },
+ "String_STR_Subzone_Urugugu_Canyon_3_body": {
+  "pt": "Templo de Urugugu",
+  "en": "Urugugu Temple"
  },
  "String_STR_Subzone_VerteronCitadelRuin_DestroyedAbyssGate_body": {
   "pt": "Portal do Abismo Destruído",
